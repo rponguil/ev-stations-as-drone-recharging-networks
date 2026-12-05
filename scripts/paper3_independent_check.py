@@ -52,7 +52,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--grid", type=float, default=150.0)
     ap.add_argument("--repo-root", default=os.path.join(os.path.dirname(
-        os.path.abspath(__file__)), "..", ".."))
+        os.path.abspath(__file__)), ".."))
     args = ap.parse_args()
 
     import geopandas as gpd

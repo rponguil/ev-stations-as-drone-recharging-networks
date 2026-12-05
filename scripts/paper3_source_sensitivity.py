@@ -11,7 +11,8 @@ cover and the pad cost per covered km2 on three station sets per city:
   OSM+OCM  the union of both, merged with the same 50 m single-linkage rule.
 Same rules as run_paper3_nb.py and paper3_policy_analysis.py: EPSG:3035,
 analysis area = administrative polygon clipped to the query disk, 150 m grid,
-R = 1 km, 99 % target, five grid origins, pad cost EUR 2,000-5,000 per site.
+R = 1 km, run until no site adds coverage, five grid origins, pad cost EUR 2,000-5,000
+per site; pads and cost are reported at 90% of the maximum reach and at the maximum.
 
 Writes data/processed/paper3/source_sensitivity.csv.
 Run from the repository root:
@@ -46,14 +47,15 @@ def project(lons, lats):
 
 
 def greedy_setcover(poly, site_xy, offset_frac):
+    """Cells added by each selected site, in order, until no site adds any; and the grid size."""
     minx, miny, maxx, maxy = poly.bounds
     off = offset_frac * GRID
     grid = np.array([(x, y) for x in np.arange(minx + off, maxx, GRID)
                      for y in np.arange(miny + off, maxy, GRID) if poly.contains(Point(x, y))])
     covers = [((grid[:, 0] - sx) ** 2 + (grid[:, 1] - sy) ** 2) <= R_SC ** 2 for sx, sy in site_xy]
     covered = np.zeros(len(grid), dtype=bool)
-    chosen, remaining = 0, set(range(len(site_xy)))
-    while covered.sum() < len(grid) * 0.99 and remaining:
+    gains, remaining = [], set(range(len(site_xy)))
+    while remaining:
         best, gain = None, -1
         for i in remaining:
             g = np.sum(covers[i] & ~covered)
@@ -62,9 +64,14 @@ def greedy_setcover(poly, site_xy, offset_frac):
         if gain <= 0:
             break
         covered |= covers[best]
-        chosen += 1
+        gains.append(int(gain))
         remaining.discard(best)
-    return chosen, 100 * covered.sum() / len(grid)
+    return gains, len(grid)
+
+
+def pads_for_fraction(gains, frac):
+    cum = np.cumsum(gains)
+    return int(np.searchsorted(cum, frac * cum[-1]) + 1)
 
 
 def main():
@@ -89,19 +96,31 @@ def main():
             cov = {r: 100 * unary_union([p.buffer(r) for p in pts]).intersection(poly).area / poly.area
                    for r in (1000, 2000)}
             runs = [greedy_setcover(poly, xy, f) for f in OFFSETS]
-            pads = [r[0] for r in runs]
-            p0, reach0 = runs[0]
-            km2 = round(reach0, 1) / 100 * area   # rounded reach, as paper3_policy_analysis.py
+            pads = [len(g) for g, _ in runs]
+            reach = [100 * sum(g) / n for g, n in runs]
+            k90 = [pads_for_fraction(g, 0.9) for g, _ in runs]
+            g0, n0 = runs[0]
+            reach0 = reach[0]
+            reach90_0 = 100 * np.cumsum(g0)[k90[0] - 1] / n0
+            km2 = round(reach0, 1) / 100 * area        # rounded reach, as paper3_policy_analysis.py
+            km2_90 = round(reach90_0, 1) / 100 * area
             rows.append({
                 "city": city, "source": name, "sites_dedup": len(xy), "sites_in_city": inside,
                 "density_per_km2": round(inside / (full.area / 1e6), 2),  # over the full admin area, as Table 1
                 "cov_R1km_pct": round(cov[1000], 1), "cov_R2km_pct": round(cov[2000], 1),
-                "pads_selected": p0, "pads_min": min(pads), "pads_max": max(pads),
+                "pads_selected": len(g0), "pads_min": min(pads), "pads_max": max(pads),
                 "pads_pct_min": round(100 * min(pads) / len(xy), 1),
                 "pads_pct_max": round(100 * max(pads) / len(xy), 1),
                 "reach_pct": round(reach0, 1),
-                "reach_min": round(min(r[1] for r in runs), 1), "reach_max": round(max(r[1] for r in runs), 1),
-                "cost_per_km2_EUR_lo": round(p0 * PAD_LO / km2), "cost_per_km2_EUR_hi": round(p0 * PAD_HI / km2),
+                "reach_min": round(min(reach), 1), "reach_max": round(max(reach), 1),
+                "cost_per_km2_EUR_lo": round(len(g0) * PAD_LO / km2),
+                "cost_per_km2_EUR_hi": round(len(g0) * PAD_HI / km2),
+                "pads90_selected": k90[0], "pads90_min": min(k90), "pads90_max": max(k90),
+                "pads90_pct_min": round(100 * min(k90) / len(xy), 1),
+                "pads90_pct_max": round(100 * max(k90) / len(xy), 1),
+                "reach90_pct": round(reach90_0, 1),
+                "cost90_per_km2_EUR_lo": round(k90[0] * PAD_LO / km2_90),
+                "cost90_per_km2_EUR_hi": round(k90[0] * PAD_HI / km2_90),
             })
             print(rows[-1], flush=True)
     pd.DataFrame(rows).to_csv(OUT, index=False)

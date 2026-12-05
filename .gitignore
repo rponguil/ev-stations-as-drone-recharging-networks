@@ -1,7 +1,3 @@
-# Large third-party raw data: fetched with scripts/download_data.py, never committed
-data/raw/dji_m300_flight/*.csv
-data/raw/battery_evtol/*.csv
-data/raw/battery_evtol/*.txt
 # Open Charge Map snapshot (not redistributed): scripts/fetch_ocm_snapshot.py
 data/thirdparty/
 
@@ -13,12 +9,6 @@ __pycache__/
 venv/
 env/
 *.egg-info/
-
-# Training/benchmark caches (regenerable; see README)
-*_checkpoint.pt
-_bench_*.pkl
-_mc_*.pkl
-_drl_policy.pt
 
 # OS / editor
 .DS_Store

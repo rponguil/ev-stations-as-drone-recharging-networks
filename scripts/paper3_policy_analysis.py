@@ -11,12 +11,20 @@ already in the repository:
      query centre, in 1 km annuli.
 
   2. WHAT would closing them cost, per city, against the alternative? The greedy set cover
-     gives the number of pads needed to reach the maximum coverage available from existing
-     stations; the residual gap is what new construction would have to cover. We cost both
-     and report cost per covered square kilometre, which is the comparable unit.
+     (run until no existing site adds coverage) gives the number of pads needed to reach the
+     maximum coverage available from existing stations, and the number needed to reach 90%
+     of that maximum; the residual gap is what new construction would have to cover. We cost
+     both points and report cost per covered square kilometre, which is the comparable unit.
 
-Writes data/processed/paper3/radial_coverage.csv, cost_benefit.csv and fig7_radial_gaps.pdf.
-Run from notebooks/:  python3 scripts/paper3_policy_analysis.py
+  3. ARE the stations a connected network? Coverage asks whether a point is within reach of
+     some station; chaining stations asks whether the station graph is connected. Nearest-
+     neighbour distances cannot answer that, so we count the connected components of the
+     graph whose edges join sites at most d apart, for several hop limits d.
+
+Reads data/processed/paper3/setcover_results.json and setcover_curve.csv (written by
+scripts/run_paper3_nb.py). Writes radial_coverage.csv, cost_benefit.csv, connectivity.csv,
+fig7_radial_gaps.pdf and fig8_setcover_curve.pdf to data/processed/paper3/.
+Run from the repository root:  python3 scripts/paper3_policy_analysis.py
 """
 import json, os, math
 import numpy as np, pandas as pd, geopandas as gpd
@@ -27,7 +35,7 @@ from shapely.geometry import Point
 from shapely.ops import unary_union
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+ROOT = os.path.abspath(os.path.join(HERE, ".."))
 CS   = os.path.join(ROOT, "data", "raw", "charging_stations")
 OSM  = os.path.join(ROOT, "data", "raw", "osm")
 OUT  = os.path.join(ROOT, "data", "processed", "paper3")
@@ -38,11 +46,13 @@ R_REF  = 2000          # metres, the reference recharging radius of the paper
 DEDUP  = 50            # metres, the same single-linkage rule used throughout
 ANNULUS = 1000         # metres
 
-# Pad hardware cost per site, EUR (DC converter + weather enclosure), as in Sec. 6.3
+# Pad hardware cost per site, EUR (DC converter + weather enclosure): an assumption of the
+# paper, reported as a range
 PAD_LO, PAD_HI = 2000, 5000
 # New station construction, EUR per site: grid connection, civils, permitting and hardware.
-# Reported as a range because it is the one figure here not derived from our own data.
+# Also an assumption, reported as a range.
 NEW_LO, NEW_HI = 25000, 60000
+HOPS_M = [1000, 2000, 2500, 4000]   # hop limits for the connectivity analysis, metres
 
 
 def dedup_cluster(gdf, radius_m):
@@ -101,41 +111,77 @@ def main():
 
     # ------------------------------------------------ 2. cost-benefit
     sc = json.load(open(f"{OUT}/setcover_results.json"))
-    cov1 = {}
+    curve = pd.read_csv(f"{OUT}/setcover_curve.csv")
     rows = []
     for city in CITIES:
         sites, poly, qc = load_city(city)
         area = poly.area / 1e6
-        c1 = unary_union(sites.geometry.buffer(1000)).intersection(poly).area / poly.area
-        cov1[city] = c1
         s = sc[city]
-        n_pads = s["n_sites_chosen"]
-        reach = s["pct_grid_covered"] / 100.0
-        km2_covered = reach * area
-        km2_gap = (1.0 - reach) * area
+        row = {"city": city, "analysis_area_km2": round(area, 1), "existing_sites": s["n_sites_total"]}
+        # two points of the same greedy run (zero-offset grid): 90% of the maximum reach, and the maximum
+        for tag, n_pads, reach_pct in (("r90", s["pads_reach90"], s["pct_grid_covered_reach90"]),
+                                       ("max", s["n_sites_chosen"], s["pct_grid_covered"])):
+            km2_covered = reach_pct / 100.0 * area
+            row.update({
+                f"pads_{tag}": n_pads,
+                f"pads_pct_of_sites_{tag}": round(100 * n_pads / s["n_sites_total"], 1),
+                f"reach_pct_{tag}": reach_pct,
+                f"km2_covered_{tag}": round(km2_covered, 1),
+                f"cost_per_km2_EUR_lo_{tag}": round(n_pads * PAD_LO / km2_covered),
+                f"cost_per_km2_EUR_hi_{tag}": round(n_pads * PAD_HI / km2_covered),
+            })
+        # marginal cost of the last ten pads of the run to the maximum, per km2 they add
+        c = curve[curve.city == city]
+        last10_km2 = c.cells_added.tail(10).sum() * s["cell_km2"]
+        row["last10_pads_km2_added"] = round(last10_km2, 4)
+        row["last10_pads_EUR_per_km2_lo"] = round(10 * PAD_LO / last10_km2)
+        # mean area added per pad, as a share of a full R = 1 km disc
+        row["mean_km2_per_pad_max"] = round(row["km2_covered_max"] / row["pads_max"], 2)
+        row["mean_pad_share_of_disc_pct"] = round(100 * row["mean_km2_per_pad_max"] / math.pi, 1)
+        km2_gap = (1.0 - s["pct_grid_covered"] / 100.0) * area
         # A new pad at R = 1 km covers at most pi km2, and less where it overlaps or spills
         # outside the boundary. We use a deliberately generous pi km2 per new site, so the
         # new-construction figure below is a lower bound on what closing the gap would cost.
         n_new = math.ceil(km2_gap / (math.pi * 1.0))
-        rows.append({
-            "city": city, "analysis_area_km2": round(area, 1),
-            "existing_sites": s["n_sites_total"], "pads_selected": n_pads,
-            "pads_pct_of_sites": s["pct_sites_needed"],
-            "reach_pct": s["pct_grid_covered"],
-            "km2_covered": round(km2_covered, 1), "km2_residual_gap": round(km2_gap, 1),
-            "colocation_cost_EUR_lo": n_pads * PAD_LO, "colocation_cost_EUR_hi": n_pads * PAD_HI,
-            "cost_per_km2_EUR_lo": round(n_pads * PAD_LO / km2_covered),
-            "cost_per_km2_EUR_hi": round(n_pads * PAD_HI / km2_covered),
+        row.update({
+            "km2_residual_gap": round(km2_gap, 1),
             "new_sites_to_close_gap_lower_bound": n_new,
             "new_construction_EUR_lo": n_new * NEW_LO, "new_construction_EUR_hi": n_new * NEW_HI,
-            "ratio_new_vs_colocation_lo": round(n_new * NEW_LO / max(n_pads * PAD_HI, 1), 1),
+            "new_construction_EUR_per_km2_lo": round(n_new * NEW_LO / km2_gap) if km2_gap > 0 else None,
+            "new_site_EUR_per_km2_lo_full_disc": round(NEW_LO / math.pi),
         })
+        rows.append(row)
     cb = pd.DataFrame(rows)
     cb.to_csv(f"{OUT}/cost_benefit.csv", index=False)
-    print("\n=== cost of co-location against cost of closing the residual gap ===")
-    print(cb[["city", "pads_selected", "reach_pct", "km2_covered", "km2_residual_gap",
-              "cost_per_km2_EUR_lo", "cost_per_km2_EUR_hi",
+    print("\n=== cost of co-location (90% of maximum reach, and maximum) and of the residual gap ===")
+    print(cb[["city", "pads_r90", "pads_pct_of_sites_r90", "reach_pct_r90", "cost_per_km2_EUR_lo_r90",
+              "pads_max", "pads_pct_of_sites_max", "reach_pct_max", "cost_per_km2_EUR_lo_max",
+              "last10_pads_EUR_per_km2_lo", "km2_residual_gap",
               "new_sites_to_close_gap_lower_bound"]].to_string(index=False))
+
+    # ------------------------------------------------ 3. connectivity of the station graph
+    from scipy.spatial import cKDTree
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+    rows = []
+    for city in CITIES:
+        sites, poly, qc = load_city(city)
+        xy = np.array([(p.x, p.y) for p in sites.geometry])
+        tree, n = cKDTree(xy), len(xy)
+        for d in HOPS_M:
+            pairs = tree.query_pairs(d, output_type="ndarray")
+            m = coo_matrix((np.ones(len(pairs)), (pairs[:, 0], pairs[:, 1])), shape=(n, n))
+            k, lab = connected_components(m, directed=False)
+            sizes = np.sort(np.bincount(lab))[::-1]
+            rows.append({"city": city, "hop_limit_km": d / 1000, "sites": n, "components": int(k),
+                         "largest_component_sites": int(sizes[0]),
+                         "largest_component_pct": round(100 * sizes[0] / n, 1),
+                         "second_component_sites": int(sizes[1]) if len(sizes) > 1 else 0,
+                         "isolated_sites": int(np.sum(sizes == 1))})
+    con = pd.DataFrame(rows)
+    con.to_csv(f"{OUT}/connectivity.csv", index=False)
+    print("\n=== connected components of the site graph (edges between sites at most d apart) ===")
+    print(con.to_string(index=False))
 
     # ------------------------------------------------ figure
     fig, axes = plt.subplots(1, 2, figsize=(13, 4.4))
@@ -152,15 +198,34 @@ def main():
 
     ax = axes[1]
     x = np.arange(len(cb)); w = 0.38
-    ax.bar(x - w / 2, cb["cost_per_km2_EUR_lo"], w, color="#1565C0", label="co-location, low")
-    ax.bar(x + w / 2, cb["cost_per_km2_EUR_hi"], w, color="#90CAF9", label="co-location, high")
+    ax.bar(x - w / 2, cb["cost_per_km2_EUR_lo_r90"], w, color="#1565C0", label="to 90% of maximum reach")
+    ax.bar(x + w / 2, cb["cost_per_km2_EUR_lo_max"], w, color="#90CAF9", label="to maximum reach")
     ax.set_xticks(x); ax.set_xticklabels([c.capitalize() for c in cb.city], rotation=15)
-    ax.set_ylabel("EUR per covered km$^2$")
+    ax.set_ylabel("EUR per covered km$^2$ (pad cost EUR 2,000)")
     ax.set_title("(b) What a covered square kilometre costs")
     ax.legend(fontsize=8); ax.grid(axis="y", alpha=0.3)
     plt.tight_layout()
-    plt.savefig(f"{OUT}/fig7_radial_gaps.pdf", dpi=150, bbox_inches="tight")
+    plt.savefig(f"{OUT}/fig7_radial_gaps.pdf", dpi=150, bbox_inches="tight",
+                metadata={"CreationDate": None})
+    plt.close(fig)
     print(f"\nsaved {OUT}/fig7_radial_gaps.pdf")
+
+    fig, ax = plt.subplots(figsize=(6.5, 4.2))
+    for city, col in zip(CITIES, COLORS):
+        c = curve[curve.city == city]
+        n_sites = sc[city]["n_sites_total"]
+        ax.plot(100 * c.pad_rank / n_sites, c.pct_of_final_reach, color=col, lw=1.8,
+                label=f"{city.capitalize()} ({len(c)} pads)")
+    ax.axhline(90, ls="--", color="gray", lw=1)
+    ax.set_xlabel("Pads selected (% of the city's retrieved sites)")
+    ax.set_ylabel("Reach (% of the maximum attainable)")
+    ax.set_title("Greedy set cover at $R$ = 1 km")
+    ax.set_ylim(0, 102); ax.legend(fontsize=8, loc="lower right"); ax.grid(alpha=0.3)
+    plt.tight_layout()
+    plt.savefig(f"{OUT}/fig8_setcover_curve.pdf", dpi=150, bbox_inches="tight",
+                metadata={"CreationDate": None})
+    plt.close(fig)
+    print(f"saved {OUT}/fig8_setcover_curve.pdf")
 
 
 if __name__ == "__main__":

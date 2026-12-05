@@ -4,6 +4,7 @@ Same rationale as the paper-4 build scripts: `nbconvert --execute` is all-or-not
 and on a timeout it leaves the notebook holding its previous outputs, which look
 valid. The cells are extracted from the notebook JSON rather than re-typed, so the
 script cannot drift from the notebook it claims to run.
+Run from the repository root:  python3 scripts/build_paper3_nb_script.py
 """
 import json
 
@@ -13,5 +14,5 @@ for c in nb["cells"]:
     if c["cell_type"] == "code":
         parts.append("".join(c["source"]))
 parts.append("\nprint('PAPER3_NB_DONE', flush=True)\n")
-open("notebooks/scripts/run_paper3_nb.py", "w").write("\n\n".join(parts))
-print("wrote notebooks/scripts/run_paper3_nb.py")
+open("scripts/run_paper3_nb.py", "w").write("\n\n".join(parts))
+print("wrote scripts/run_paper3_nb.py")

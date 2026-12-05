@@ -50,7 +50,7 @@ QUERY_RADIUS_M = {"ghent": 12000, "barcelona": 12000, "lisbon": 12000,
                    "amsterdam": 15000, "berlin": 20000}
 
 print("Setup complete.")
-print(f"Output directory: {FIG_DIR}")
+print(f"Output directory: {os.path.relpath(FIG_DIR, BASE)}")
 print(f"PROJ_CRS = {PROJ_CRS} (equal-area)")
 
 
@@ -574,6 +574,7 @@ print("\nLaTeX table saved -> table1_summary.tex")
 GRID_SPACING_M = 150
 R_SETCOVER = 1000
 GRID_OFFSETS = [0.0, 0.2, 0.4, 0.6, 0.8]   # fractions of GRID_SPACING_M
+REACH_FRACTIONS = [0.90, 0.95]             # points on the reach-pads curve reported besides the maximum
 
 # Why the grid origin is swept.
 #
@@ -582,9 +583,15 @@ GRID_OFFSETS = [0.0, 0.2, 0.4, 0.6, 0.8]   # fractions of GRID_SPACING_M
 # by a few tens of metres and a different site wins a tie, and the chain of later
 # choices changes with it. The COVERAGE the procedure reaches is stable -- it is a
 # property of the station geometry -- but the NUMBER OF PADS is not, and the cost
-# table is proportional to it. Reporting a single pad count as "7.1% of stations"
-# claims a precision the method does not have, so we sweep five grid origins and
-# report the range.
+# table is proportional to it. We therefore sweep five grid origins and report the range.
+#
+# Why the whole curve is kept.
+#
+# The greedy runs until no remaining site adds a single grid cell (no coverage target),
+# and records the cells each selected pad adds. The last pads add very little: in some
+# cities the final ten add one 150 m cell each. A pad count "to the maximum" is therefore
+# dominated by a tail of near-useless pads, so we also report the number of pads needed
+# to reach 90% and 95% of the maximum reach.
 
 def greedy_setcover(poly, site_xy, offset_frac):
     minx, miny, maxx, maxy = poly.bounds
@@ -602,10 +609,9 @@ def greedy_setcover(poly, site_xy, offset_frac):
         d2 = (grid_xy[:, 0]-sx)**2 + (grid_xy[:, 1]-sy)**2
         site_covers.append(d2 <= R_SETCOVER**2)
     covered = np.zeros(n_grid, dtype=bool)
-    chosen = []
+    gains = []
     remaining = set(range(len(site_xy)))
-    target = 0.99
-    while covered.sum() < n_grid * target and remaining:
+    while remaining:
         best_site, best_gain = None, -1
         for i in remaining:
             gain = np.sum(site_covers[i] & ~covered)
@@ -615,11 +621,19 @@ def greedy_setcover(poly, site_xy, offset_frac):
         if best_gain <= 0:
             break
         covered |= site_covers[best_site]
-        chosen.append(best_site)
+        gains.append(int(best_gain))
         remaining.discard(best_site)
-    return len(chosen), 100*covered.sum()/n_grid, n_grid
+    return gains, n_grid
+
+
+def pads_for_fraction(gains, frac):
+    """Smallest number of pads whose cumulative gain reaches frac of the final reach."""
+    cum = np.cumsum(gains)
+    return int(np.searchsorted(cum, frac * cum[-1]) + 1)
+
 
 setcover_results = {}
+curve_rows = []
 for city in CITY_NAMES:
     # Same denominator as the coverage analysis (city_poly, i.e. clipped to the
     # queried disk for Ghent and Berlin). Running the set cover over the full
@@ -634,31 +648,52 @@ for city in CITY_NAMES:
 
     runs = [greedy_setcover(poly, site_xy, f) for f in GRID_OFFSETS]
     runs = [r for r in runs if r is not None]
-    pads = [r[0] for r in runs]
-    covs = [r[1] for r in runs]
-    base_pads, base_cov, n_grid = runs[0]
+    pads = [len(g) for g, _ in runs]
+    covs = [100*sum(g)/n for g, n in runs]
+    gains0, n_grid = runs[0]
 
-    setcover_results[city] = {
+    res = {
         "n_sites_total": n_sites,
         "n_grid_points": n_grid,
         "grid_offsets_frac": GRID_OFFSETS,
-        "n_sites_chosen": base_pads,
+        "stop_rule": "until no remaining site adds a grid cell",
+        "n_sites_chosen": len(gains0),
         "n_sites_chosen_min": int(min(pads)),
         "n_sites_chosen_max": int(max(pads)),
-        "pct_sites_needed": round(100*base_pads/n_sites, 1),
+        "pct_sites_needed": round(100*len(gains0)/n_sites, 1),
         "pct_sites_needed_min": round(100*min(pads)/n_sites, 1),
         "pct_sites_needed_max": round(100*max(pads)/n_sites, 1),
-        "pct_grid_covered": round(base_cov, 1),
+        "pct_grid_covered": round(covs[0], 1),
         "pct_grid_covered_min": round(min(covs), 1),
         "pct_grid_covered_max": round(max(covs), 1),
     }
+    for fr in REACH_FRACTIONS:
+        tag = f"{round(100*fr)}"
+        k = [pads_for_fraction(g, fr) for g, _ in runs]
+        cov_k = [100*np.cumsum(g)[kk-1]/n for (g, n), kk in zip(runs, k)]
+        res[f"pads_reach{tag}"] = k[0]
+        res[f"pads_reach{tag}_min"] = int(min(k))
+        res[f"pads_reach{tag}_max"] = int(max(k))
+        res[f"pct_sites_reach{tag}_min"] = round(100*min(k)/n_sites, 1)
+        res[f"pct_sites_reach{tag}_max"] = round(100*max(k)/n_sites, 1)
+        res[f"pct_grid_covered_reach{tag}"] = round(cov_k[0], 1)
+    res["last10_pad_gains_cells"] = gains0[-10:]
+    res["cell_km2"] = GRID_SPACING_M**2 / 1e6
+    setcover_results[city] = res
+    cum = np.cumsum(gains0)
+    for j, (g, c) in enumerate(zip(gains0, cum), start=1):
+        curve_rows.append({"city": city, "pad_rank": j, "cells_added": g,
+                           "pct_analysis_area": round(100*c/n_grid, 3),
+                           "pct_of_final_reach": round(100*c/cum[-1], 3)})
     print(f"{city.capitalize():12s}: {min(pads):4d}-{max(pads):<4d} of {n_sites:4d} sites "
           f"({100*min(pads)/n_sites:4.1f}-{100*max(pads)/n_sites:4.1f}%) across {len(runs)} grid origins, "
-          f"reaching {min(covs):5.1f}-{max(covs):5.1f}% of the R=1km-coverable area")
+          f"reaching {min(covs):5.1f}-{max(covs):5.1f}% of the analysis area; "
+          f"90% of that reach with {res['pads_reach90_min']}-{res['pads_reach90_max']} pads")
 
 with open(f"{FIG_DIR}/setcover_results.json", "w") as f:
     json.dump(setcover_results, f, indent=2)
-print("\nSaved -> setcover_results.json")
+pd.DataFrame(curve_rows).to_csv(f"{FIG_DIR}/setcover_curve.csv", index=False)
+print("\nSaved -> setcover_results.json, setcover_curve.csv")
 
 
 R_GAP = 2000   # metres, the reference radius of Figure 3 and of Section 6.2

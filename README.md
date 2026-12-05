@@ -18,18 +18,35 @@ results/       tables and figures reported in the paper
 
 ## Reproducing the results
 
+Run every command from the repository root.
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/download_data.py          # verify inputs
-jupyter lab                              # run the notebooks in numerical order
-python scripts/paper3_policy_analysis.py # radial coverage profile and pad cost
+python scripts/download_data.py            # verify the inputs against CHECKSUMS.sha256
+python scripts/run_paper3_nb.py            # the notebook as a script: Tables 1, 3, 4, Figures 1-6,
+                                           # set cover (setcover_results.json, setcover_curve.csv)
+python scripts/paper3_policy_analysis.py   # radial profile, pad cost, connectivity (Figures 7-8)
+python scripts/paper3_independent_check.py # re-derives Table 1 by a separate code path
 ```
 
-Register sensitivity (Table 5 of the paper): the same results with Open Charge Map
-added to OpenStreetMap. The Open Charge Map snapshot is not redistributed (see
-`data/raw/README.md`); fetch a current one with a free API key, or use the
-results already in `data/processed/paper3/source_sensitivity.csv`:
+`scripts/run_paper3_nb.py` is generated from `notebooks/paper3_01_coverage_analysis.ipynb`
+by `scripts/build_paper3_nb_script.py`, so the two cannot drift; the notebook can also be run
+in Jupyter. Figures are written to `data/processed/paper3/`; the copies used in the paper are
+in `results/`. `paper3_policy_analysis.py` reads the set-cover outputs, so it runs after the
+notebook.
+
+| Output (`data/processed/paper3/`) | Produced by | Used in the paper |
+|---|---|---|
+| `table1_summary.csv`, `table2_charging_times.csv`, `gap_analysis.csv` | notebook | Tables 1, 3 and 4 |
+| `setcover_results.json`, `setcover_curve.csv` | notebook | Table 5, Figure 8 |
+| `radial_coverage.csv`, `cost_benefit.csv`, `connectivity.csv` | `paper3_policy_analysis.py` | Section 4.4, Tables 2 and 5, Figure 7 |
+| `source_sensitivity.csv` | `paper3_source_sensitivity.py` | Table 6 |
+
+Register sensitivity (Table 6): the same results with Open Charge Map added to
+OpenStreetMap. The Open Charge Map snapshot is not redistributed (see
+`data/raw/README.md`); fetch a current one with a free API key, or use the results already
+in `data/processed/paper3/source_sensitivity.csv`:
 
 ```bash
 OCM_API_KEY=<key> python scripts/fetch_ocm_snapshot.py
