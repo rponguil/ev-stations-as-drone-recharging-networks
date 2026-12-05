@@ -1,0 +1,92 @@
+[
+  {
+    "city": "Ghent",
+    "query": "Ghent, Belgium",
+    "bbox": {
+      "lon_min": 3.5797616,
+      "lat_min": 50.9795422,
+      "lon_max": 3.8493413,
+      "lat_max": 51.188891
+    },
+    "area_km2": 399.0,
+    "centroid": {
+      "lat": 51.07449146715134,
+      "lon": 3.7255298145165625
+    },
+    "source": "OpenStreetMap via OSMnx",
+    "license": "ODbL 1.0",
+    "retrieved": "2026-04-10"
+  },
+  {
+    "city": "Amsterdam",
+    "query": "Amsterdam, Netherlands",
+    "bbox": {
+      "lon_min": 4.7287776,
+      "lat_min": 52.2781742,
+      "lon_max": 5.0791622,
+      "lat_max": 52.4310638
+    },
+    "area_km2": 587.9,
+    "centroid": {
+      "lat": 52.373432806398746,
+      "lon": 4.904530998168495
+    },
+    "source": "OpenStreetMap via OSMnx",
+    "license": "ODbL 1.0",
+    "retrieved": "2026-04-10"
+  },
+  {
+    "city": "Barcelona",
+    "query": "Barcelona, Spain",
+    "bbox": {
+      "lon_min": 2.0524977,
+      "lat_min": 41.3170353,
+      "lon_max": 2.2283555,
+      "lat_max": 41.4679135
+    },
+    "area_km2": 180.3,
+    "centroid": {
+      "lat": 41.39980517869118,
+      "lon": 2.151000720226856
+    },
+    "source": "OpenStreetMap via OSMnx",
+    "license": "ODbL 1.0",
+    "retrieved": "2026-04-10"
+  },
+  {
+    "city": "Berlin",
+    "query": "Berlin, Germany",
+    "bbox": {
+      "lon_min": 13.088345,
+      "lat_min": 52.3382448,
+      "lon_max": 13.7611609,
+      "lat_max": 52.6755087
+    },
+    "area_km2": 2400.7,
+    "centroid": {
+      "lat": 52.501494086807,
+      "lon": 13.402316138410086
+    },
+    "source": "OpenStreetMap via OSMnx",
+    "license": "ODbL 1.0",
+    "retrieved": "2026-04-10"
+  },
+  {
+    "city": "Lisbon",
+    "query": "Lisbon, Portugal",
+    "bbox": {
+      "lon_min": -9.2298356,
+      "lat_min": 38.6913994,
+      "lon_max": -9.0863328,
+      "lat_max": 38.7967584
+    },
+    "area_km2": 143.0,
+    "centroid": {
+      "lat": 38.74268806976395,
+      "lon": -9.156090963141018
+    },
+    "source": "OpenStreetMap via OSMnx",
+    "license": "ODbL 1.0",
+    "retrieved": "2026-04-10"
+  }
+]

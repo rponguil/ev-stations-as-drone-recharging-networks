@@ -1,0 +1,6 @@
+Charger type,Power (kW),Battery-limited,50% top-up (min),20-90% (min),Full charge (min),Note
+AC Slow (3.7 kW),3.7,True,21.4,30.0,60.0,Typical residential EV
+AC Fast (11 kW),11.0,True,21.4,30.0,60.0,Public AC type 2
+AC Fast (22 kW),22.0,True,21.4,30.0,60.0,Public AC fast
+DC Rapid (50 kW),50.0,True,21.4,30.0,60.0,CCS/CHAdeMO rapid
+DC Ultra (150 kW),150.0,True,21.4,30.0,60.0,DC ultra-rapid

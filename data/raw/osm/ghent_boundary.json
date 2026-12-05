@@ -1,0 +1,18 @@
+{
+  "city": "Ghent",
+  "query": "Ghent, Belgium",
+  "bbox": {
+    "lon_min": 3.5797616,
+    "lat_min": 50.9795422,
+    "lon_max": 3.8493413,
+    "lat_max": 51.188891
+  },
+  "area_km2": 399.0,
+  "centroid": {
+    "lat": 51.07449146715134,
+    "lon": 3.7255298145165625
+  },
+  "source": "OpenStreetMap via OSMnx",
+  "license": "ODbL 1.0",
+  "retrieved": "2026-04-10"
+}

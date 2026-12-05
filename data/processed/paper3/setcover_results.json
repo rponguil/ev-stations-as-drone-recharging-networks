@@ -1,0 +1,102 @@
+{
+  "ghent": {
+    "n_sites_total": 417,
+    "n_grid_points": 6249,
+    "grid_offsets_frac": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "n_sites_chosen": 75,
+    "n_sites_chosen_min": 75,
+    "n_sites_chosen_max": 80,
+    "pct_sites_needed": 18.0,
+    "pct_sites_needed_min": 18.0,
+    "pct_sites_needed_max": 19.2,
+    "pct_grid_covered": 71.1,
+    "pct_grid_covered_min": 71.1,
+    "pct_grid_covered_max": 71.4
+  },
+  "amsterdam": {
+    "n_sites_total": 880,
+    "n_grid_points": 9755,
+    "grid_offsets_frac": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "n_sites_chosen": 115,
+    "n_sites_chosen_min": 111,
+    "n_sites_chosen_max": 119,
+    "pct_sites_needed": 13.1,
+    "pct_sites_needed_min": 12.6,
+    "pct_sites_needed_max": 13.5,
+    "pct_grid_covered": 67.7,
+    "pct_grid_covered_min": 67.7,
+    "pct_grid_covered_max": 67.8
+  },
+  "barcelona": {
+    "n_sites_total": 183,
+    "n_grid_points": 4503,
+    "grid_offsets_frac": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "n_sites_chosen": 60,
+    "n_sites_chosen_min": 58,
+    "n_sites_chosen_max": 63,
+    "pct_sites_needed": 32.8,
+    "pct_sites_needed_min": 31.7,
+    "pct_sites_needed_max": 34.4,
+    "pct_grid_covered": 80.2,
+    "pct_grid_covered_min": 80.1,
+    "pct_grid_covered_max": 80.4
+  },
+  "berlin": {
+    "n_sites_total": 1389,
+    "n_grid_points": 35939,
+    "grid_offsets_frac": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "n_sites_chosen": 369,
+    "n_sites_chosen_min": 369,
+    "n_sites_chosen_max": 378,
+    "pct_sites_needed": 26.6,
+    "pct_sites_needed_min": 26.6,
+    "pct_sites_needed_max": 27.2,
+    "pct_grid_covered": 68.7,
+    "pct_grid_covered_min": 68.7,
+    "pct_grid_covered_max": 68.7
+  },
+  "lisbon": {
+    "n_sites_total": 760,
+    "n_grid_points": 3850,
+    "grid_offsets_frac": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "n_sites_chosen": 54,
+    "n_sites_chosen_min": 53,
+    "n_sites_chosen_max": 55,
+    "pct_sites_needed": 7.1,
+    "pct_sites_needed_min": 7.0,
+    "pct_sites_needed_max": 7.2,
+    "pct_grid_covered": 99.1,
+    "pct_grid_covered_min": 99.0,
+    "pct_grid_covered_max": 99.1
+  }
+}

@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\caption{EV charging infrastructure and drone recharging coverage by city (deduplicated sites, EPSG:3035).}
+\label{tab:infrastructure_summary}
+\centering
+\footnotesize
+\begin{tabular}{lrrrrr}
+\toprule
+Statistic & Ghent & Amsterdam & Barcelona & Berlin & Lisbon \\
+\midrule
+Administrative area (km$^2$) & 157.8 & 219.5 & 101.3 & 891.1 & 86.8 \\
+Analysis area, queried (km$^2$) & 140.8 & 219.5 & 101.3 & 808.7 & 86.8 \\
+Area never queried (\%) & 10.7 & 0.0 & 0.0 & 9.2 & 0.0 \\
+\addlinespace
+Raw OSM nodes retrieved & 582 & 1268 & 202 & 1737 & 828 \\
+Sites after deduplication & 417 & 880 & 183 & 1389 & 760 \\
+\quad of which inside the city & 346 & 700 & 131 & 1303 & 408 \\
+In-city sites with a power tag & 37 & 81 & 21 & 284 & 265 \\
+\quad as \% of in-city sites & 10.7 & 11.6 & 16.0 & 21.8 & 65.0 \\
+Fast sites, $\geq$\,22\,kW & 35 & 8 & 16 & 112 & 188 \\
+\quad as \% of power-tagged sites & 94.6 & 9.9 & 76.2 & 39.4 & 70.9 \\
+\addlinespace
+Density (in-city sites/km$^2$) & 2.19 & 3.19 & 1.29 & 1.46 & 4.70 \\
+Median NN distance (m) & 162 & 113 & 315 & 224 & 168 \\
+\addlinespace
+Coverage $R=1$\,km (\%) & 71.3 & 67.7 & 80.2 & 68.7 & 99.4 \\
+Coverage $R=2$\,km (\%) & 91.9 & 86.4 & 97.2 & 87.5 & 100.0 \\
+Coverage $R=3$\,km (\%) & 99.8 & 91.1 & 99.9 & 95.9 & 100.0 \\
+Coverage $R=2$\,km, full polygon (\%) & 82.0 & 86.4 & 97.2 & 80.0 & 100.0 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\begin{minipage}{\linewidth}\footnotesize
+Two denominators appear in this table. Rates---density, power-tag completeness and fast-charging share---count only the sites that fall inside the administrative boundary, because the circular Overpass query is centred on the city but extends past it. Coverage rows use every retrieved site in the numerator, since a station just outside the boundary still covers area inside it, over the analysis area (the administrative polygon intersected with the queried disk); the last row gives coverage over the full administrative polygon, in which the never-queried strip of Ghent and Berlin counts as uncovered. The two coincide for Amsterdam, Barcelona and Lisbon, whose polygons lie entirely within their queried disk.
+\end{minipage}
+\end{table}

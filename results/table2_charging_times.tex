@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Estimated drone recharging times for {DJI} Matrice 300 {RTK} (274.2\,Wh battery) at EV charging stations. The 50\% top-up and 20--90\% columns are capped by the battery's own charge-acceptance limit (383.9\,W at 220--240\,V, derived from the {DJI} {BS60} specification) at 90\% charging efficiency. The full-charge column is {DJI}'s own published figure, not an extrapolation: above $\sim$90\% state of charge the pack tapers under constant voltage and the linear model, calibrated on the 20--90\% window, does not apply (extrapolating it would give 42.9\,min against the manufacturer's 60).}
+\label{tab:charging_times}
+\footnotesize
+\begin{tabular}{lrrrrl}
+\toprule
+Charger type & Power (kW) & 50\% top-up (min) & 20-90\% (min) & Full charge (min) & Note \\
+\midrule
+AC Slow (3.7 kW) & 3.7 & 21.4 & 30.0 & 60.0 & Typical residential EV \\
+AC Fast (11 kW) & 11.0 & 21.4 & 30.0 & 60.0 & Public AC type 2 \\
+AC Fast (22 kW) & 22.0 & 21.4 & 30.0 & 60.0 & Public AC fast \\
+DC Rapid (50 kW) & 50.0 & 21.4 & 30.0 & 60.0 & CCS/CHAdeMO rapid \\
+DC Ultra (150 kW) & 150.0 & 21.4 & 30.0 & 60.0 & DC ultra-rapid \\
+\bottomrule
+\end{tabular}
+\end{table}

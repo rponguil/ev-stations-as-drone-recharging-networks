@@ -1,0 +1,18 @@
+{
+  "city": "Amsterdam",
+  "query": "Amsterdam, Netherlands",
+  "bbox": {
+    "lon_min": 4.7287776,
+    "lat_min": 52.2781742,
+    "lon_max": 5.0791622,
+    "lat_max": 52.4310638
+  },
+  "area_km2": 587.9,
+  "centroid": {
+    "lat": 52.373432806398746,
+    "lon": 4.904530998168495
+  },
+  "source": "OpenStreetMap via OSMnx",
+  "license": "ODbL 1.0",
+  "retrieved": "2026-04-10"
+}

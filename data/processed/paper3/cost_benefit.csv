@@ -1,0 +1,6 @@
+city,analysis_area_km2,existing_sites,pads_selected,pads_pct_of_sites,reach_pct,km2_covered,km2_residual_gap,colocation_cost_EUR_lo,colocation_cost_EUR_hi,cost_per_km2_EUR_lo,cost_per_km2_EUR_hi,new_sites_to_close_gap_lower_bound,new_construction_EUR_lo,new_construction_EUR_hi,ratio_new_vs_colocation_lo
+ghent,140.8,417,75,18.0,71.1,100.1,40.7,150000,375000,1498,3746,13,325000,780000,0.9
+amsterdam,219.5,880,115,13.1,67.7,148.6,70.9,230000,575000,1548,3869,23,575000,1380000,1.0
+barcelona,101.3,183,60,32.8,80.2,81.3,20.1,120000,300000,1476,3691,7,175000,420000,0.6
+berlin,808.7,1389,369,26.6,68.7,555.6,253.1,738000,1845000,1328,3321,81,2025000,4860000,1.1
+lisbon,86.8,760,54,7.1,99.1,86.1,0.8,108000,270000,1255,3137,1,25000,60000,0.1

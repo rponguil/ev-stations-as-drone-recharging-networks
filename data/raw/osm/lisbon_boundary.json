@@ -1,0 +1,18 @@
+{
+  "city": "Lisbon",
+  "query": "Lisbon, Portugal",
+  "bbox": {
+    "lon_min": -9.2298356,
+    "lat_min": 38.6913994,
+    "lon_max": -9.0863328,
+    "lat_max": 38.7967584
+  },
+  "area_km2": 143.0,
+  "centroid": {
+    "lat": 38.74268806976395,
+    "lon": -9.156090963141018
+  },
+  "source": "OpenStreetMap via OSMnx",
+  "license": "ODbL 1.0",
+  "retrieved": "2026-04-10"
+}

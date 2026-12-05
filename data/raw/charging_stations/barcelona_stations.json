@@ -1,0 +1,2552 @@
+{
+  "city": "Barcelona",
+  "source": "OpenStreetMap via Overpass API",
+  "license": "ODbL 1.0",
+  "retrieved": "2026-04-10",
+  "center_lat": 41.3851,
+  "center_lon": 2.1734,
+  "radius_m": 12000,
+  "count": 202,
+  "stations": [
+    {
+      "id": 1780667024,
+      "type": "node",
+      "lat": 41.4200801,
+      "lon": 2.1815243,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 2814259717,
+      "type": "node",
+      "lat": 41.3942074,
+      "lon": 2.1237921,
+      "tags": {
+        "amenity": "charging_station",
+        "authentication:none": "no",
+        "motorcar": "no",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747",
+        "scooter": "yes",
+        "socket:schuko": "2"
+      }
+    },
+    {
+      "id": 2814259718,
+      "type": "node",
+      "lat": 41.3973443,
+      "lon": 2.1199367,
+      "tags": {
+        "amenity": "charging_station",
+        "authentication:none": "no",
+        "motorcar": "no",
+        "scooter": "yes",
+        "socket:schuko": "2"
+      }
+    },
+    {
+      "id": 2906221883,
+      "type": "node",
+      "lat": 41.4058243,
+      "lon": 2.2014665,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Cepsa",
+        "brand:-2024": "Cepsa",
+        "brand:wikidata": "Q608819",
+        "capacity": "1",
+        "check_date": "2025-09-29",
+        "fee": "yes",
+        "operator:-2024": "Cepsa",
+        "operator:wikidata:-2024": "Q608819",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "150 kW"
+      }
+    },
+    {
+      "id": 3124210225,
+      "type": "node",
+      "lat": 41.3935439,
+      "lon": 2.2042982,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 3391891615,
+      "type": "node",
+      "lat": 41.3929053,
+      "lon": 2.1464911,
+      "tags": {
+        "amenity": "charging_station",
+        "note": "Connection Type: CEE 7/4 - Schuko - Type F",
+        "operator": "LIVE - Endesa",
+        "socket:schuko": "1"
+      }
+    },
+    {
+      "id": 4472013493,
+      "type": "node",
+      "lat": 41.3278103,
+      "lon": 2.1158155,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "aparquesina"
+      }
+    },
+    {
+      "id": 4500810213,
+      "type": "node",
+      "lat": 41.3272539,
+      "lon": 2.118422,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Afrifruit"
+      }
+    },
+    {
+      "id": 4512774492,
+      "type": "node",
+      "lat": 41.3490098,
+      "lon": 2.0988434,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Walter dec"
+      }
+    },
+    {
+      "id": 4520292590,
+      "type": "node",
+      "lat": 41.3309234,
+      "lon": 2.1180092,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Diego Mart\u00ednez grupo (F)"
+      }
+    },
+    {
+      "id": 4520331492,
+      "type": "node",
+      "lat": 41.3283333,
+      "lon": 2.1164239,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Diego Mart\u00ednez grupo (B)"
+      }
+    },
+    {
+      "id": 4520394593,
+      "type": "node",
+      "lat": 41.3166519,
+      "lon": 2.1423757,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Seur Barcelona"
+      }
+    },
+    {
+      "id": 4542507289,
+      "type": "node",
+      "lat": 41.3354803,
+      "lon": 2.1139454,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Hortec"
+      }
+    },
+    {
+      "id": 4638098647,
+      "type": "node",
+      "lat": 41.4035987,
+      "lon": 2.1301979,
+      "tags": {
+        "amenity": "charging_station",
+        "fee": "no",
+        "location": "underground",
+        "name": "Parking Doctor Roig i Ravent\u00f3s",
+        "parking:fee": "yes",
+        "phone": "+34 93 567 88 88",
+        "website": "http://www.med.es/cat/altres/aparcament/home.aspx"
+      }
+    },
+    {
+      "id": 4689134967,
+      "type": "node",
+      "lat": 41.4027857,
+      "lon": 2.1946066,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 4715218222,
+      "type": "node",
+      "lat": 41.4108943,
+      "lon": 2.1746185,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 4733996186,
+      "type": "node",
+      "lat": 41.4072601,
+      "lon": 2.2180114,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "1",
+        "mapillary": "543501717055878",
+        "survey:date": "2019-04-10"
+      }
+    },
+    {
+      "id": 4734000997,
+      "type": "node",
+      "lat": 41.4051991,
+      "lon": 2.2076016,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 4736014160,
+      "type": "node",
+      "lat": 41.4057213,
+      "lon": 2.1928104,
+      "tags": {
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2",
+        "operator": "Ajuntament de Barcelona"
+      }
+    },
+    {
+      "id": 4832171304,
+      "type": "node",
+      "lat": 41.4047827,
+      "lon": 2.174849,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Endesa",
+        "operator:wikidata": "Q1275336"
+      }
+    },
+    {
+      "id": 4979164283,
+      "type": "node",
+      "lat": 41.4325077,
+      "lon": 2.2048826,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 4995150110,
+      "type": "node",
+      "lat": 41.4200154,
+      "lon": 2.2017059,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 5071116152,
+      "type": "node",
+      "lat": 41.4311482,
+      "lon": 2.1833931,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50 kW",
+        "socket:type2": "1",
+        "socket:type2:output": "22",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "50 kW"
+      }
+    },
+    {
+      "id": 5159763122,
+      "type": "node",
+      "lat": 41.3962144,
+      "lon": 2.1588829,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "Endolla Barcelona Charging Station",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 5208083068,
+      "type": "node",
+      "lat": 41.3802736,
+      "lon": 2.1873292,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "operator:short": "AMB",
+        "operator:wikidata": "Q4859869"
+      }
+    },
+    {
+      "id": 5310083454,
+      "type": "node",
+      "lat": 41.3884215,
+      "lon": 2.1694849,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 5356563841,
+      "type": "node",
+      "lat": 41.4084744,
+      "lon": 2.2030778,
+      "tags": {
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "motor_vehicle": "no",
+        "motorcycle": "yes",
+        "note": "Solo motocicletas / ciclomotores"
+      }
+    },
+    {
+      "id": 5626112421,
+      "type": "node",
+      "lat": 41.4064651,
+      "lon": 2.1522345,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 5863134138,
+      "type": "node",
+      "lat": 41.3910144,
+      "lon": 2.1964325,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 5891494517,
+      "type": "node",
+      "lat": 41.4145451,
+      "lon": 2.172473,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747",
+        "socket:chademo": "1",
+        "socket:chademo:output": "44 kW",
+        "socket:type2_cable": "1",
+        "socket:type2_cable:output": "22 kW",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "44 kW"
+      }
+    },
+    {
+      "id": 5891504462,
+      "type": "node",
+      "lat": 41.4108756,
+      "lon": 2.1746227,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "4",
+        "email": "atclientbsm@bsmsa.cat",
+        "operator": "BSM"
+      }
+    },
+    {
+      "id": 6002183386,
+      "type": "node",
+      "lat": 41.4368817,
+      "lon": 2.1911253,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 6074427521,
+      "type": "node",
+      "lat": 41.3755364,
+      "lon": 2.1893793,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 6131170578,
+      "type": "node",
+      "lat": 41.3850628,
+      "lon": 2.1160828,
+      "tags": {
+        "addr:city": "Barcelona",
+        "addr:street": "Carrer de Pascual i Vila",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Ajuntament de Barcelona"
+      }
+    },
+    {
+      "id": 6131177709,
+      "type": "node",
+      "lat": 41.3825368,
+      "lon": 2.1061881,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "IBIL"
+      }
+    },
+    {
+      "id": 6162090492,
+      "type": "node",
+      "lat": 41.4012221,
+      "lon": 2.122917,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 6174609747,
+      "type": "node",
+      "lat": 41.3799597,
+      "lon": 2.1390713,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Ajuntament de Barcelona"
+      }
+    },
+    {
+      "id": 6174609748,
+      "type": "node",
+      "lat": 41.3799311,
+      "lon": 2.1390122,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Ajuntament de Barcelona"
+      }
+    },
+    {
+      "id": 6273962858,
+      "type": "node",
+      "lat": 41.3965963,
+      "lon": 2.2003231,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 6395983665,
+      "type": "node",
+      "lat": 41.3145213,
+      "lon": 2.1050735,
+      "tags": {
+        "amenity": "charging_station",
+        "amperage": "16",
+        "authentication:none": "yes",
+        "bicycle": "yes",
+        "capacity": "4",
+        "fee": "no",
+        "scooter": "yes",
+        "socket:schuko": "4",
+        "voltage": "230"
+      }
+    },
+    {
+      "id": 6420432587,
+      "type": "node",
+      "lat": 41.4319685,
+      "lon": 2.1545076,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 6569396803,
+      "type": "node",
+      "lat": 41.4451032,
+      "lon": 2.2112577,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "operator": "Ajuntament de Santa Coloma de Gramenet"
+      }
+    },
+    {
+      "id": 6569397683,
+      "type": "node",
+      "lat": 41.4518609,
+      "lon": 2.2183447,
+      "tags": {
+        "access": "permissive",
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 6766631062,
+      "type": "node",
+      "lat": 41.4097336,
+      "lon": 2.2033972,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "4"
+      }
+    },
+    {
+      "id": 6977931003,
+      "type": "node",
+      "lat": 41.3875828,
+      "lon": 2.0402185,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 7026769886,
+      "type": "node",
+      "lat": 41.4412626,
+      "lon": 2.1649956,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Endolla",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50",
+        "socket:type2": "1",
+        "socket:type2:output": "22",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "50"
+      }
+    },
+    {
+      "id": 7055142571,
+      "type": "node",
+      "lat": 41.4130171,
+      "lon": 2.220713,
+      "tags": {
+        "access": "no",
+        "amenity": "charging_station",
+        "bus": "yes",
+        "name": "Bus TMB",
+        "operator": "TMB"
+      }
+    },
+    {
+      "id": 7117521691,
+      "type": "node",
+      "lat": 41.4116471,
+      "lon": 2.2184912,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 7146870059,
+      "type": "node",
+      "lat": 41.4925248,
+      "lon": 2.1850184,
+      "tags": {
+        "addr:postcode": "08110",
+        "addr:street": "Carrer de Tarragona",
+        "addr:unit": "1",
+        "amenity": "charging_station",
+        "fuel:electricity": "yes",
+        "self_service": "yes"
+      }
+    },
+    {
+      "id": 7734769776,
+      "type": "node",
+      "lat": 41.3744102,
+      "lon": 2.0721745,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "motorcar": "yes",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "operator:short": "AMB",
+        "operator:wikidata": "Q4859869",
+        "socket:chademo": "yes",
+        "socket:chademo:output": "50 kW"
+      }
+    },
+    {
+      "id": 7787676117,
+      "type": "node",
+      "lat": 41.3534204,
+      "lon": 2.1227771,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "motorcar": "yes",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "operator:short": "AMB",
+        "operator:wikidata": "Q4859869",
+        "scooter": "yes"
+      }
+    },
+    {
+      "id": 7961240671,
+      "type": "node",
+      "lat": 41.3744625,
+      "lon": 2.0721596,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "covered": "no",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "operator:short": "AMB",
+        "operator:wikidata": "Q4859869",
+        "scooter": "yes",
+        "socket:schuko": "yes",
+        "socket:schuko:output": "3 kW"
+      }
+    },
+    {
+      "id": 7961252547,
+      "type": "node",
+      "lat": 41.3528991,
+      "lon": 2.0886703,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "covered": "no",
+        "motorcar": "yes",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "socket:chademo": "yes",
+        "socket:chademo:output": "50 kW"
+      }
+    },
+    {
+      "id": 7961252548,
+      "type": "node",
+      "lat": 41.3529202,
+      "lon": 2.0887408,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "covered": "no",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "scooter": "yes",
+        "socket:schuko": "yes",
+        "socket:schuko:output": "3 kW"
+      }
+    },
+    {
+      "id": 8263475320,
+      "type": "node",
+      "lat": 41.3892913,
+      "lon": 2.1613613,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "maxstay": "2 hours",
+        "motorcar": "no",
+        "motorcycle": "yes",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747",
+        "payment:app": "yes"
+      }
+    },
+    {
+      "id": 8268370182,
+      "type": "node",
+      "lat": 41.3818545,
+      "lon": 2.1259691,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 8268370183,
+      "type": "node",
+      "lat": 41.3818454,
+      "lon": 2.1259481,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "6"
+      }
+    },
+    {
+      "id": 8268370184,
+      "type": "node",
+      "lat": 41.3818362,
+      "lon": 2.1259276,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "5"
+      }
+    },
+    {
+      "id": 8291710356,
+      "type": "node",
+      "lat": 41.3932639,
+      "lon": 2.1459602,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 8294859134,
+      "type": "node",
+      "lat": 41.3938054,
+      "lon": 2.1493034,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 8497827950,
+      "type": "node",
+      "lat": 41.3532356,
+      "lon": 2.1065801,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "AMB Electrolineres"
+      }
+    },
+    {
+      "id": 8938022290,
+      "type": "node",
+      "lat": 41.3945577,
+      "lon": 2.1523616,
+      "tags": {
+        "amenity": "charging_station",
+        "motorcycle": "yes",
+        "ref": "15702"
+      }
+    },
+    {
+      "id": 8938022291,
+      "type": "node",
+      "lat": 41.3945502,
+      "lon": 2.1523275,
+      "tags": {
+        "amenity": "charging_station",
+        "motorcycle": "yes",
+        "ref": "15701"
+      }
+    },
+    {
+      "id": 8950996826,
+      "type": "node",
+      "lat": 41.3884012,
+      "lon": 2.1822733,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 8963318718,
+      "type": "node",
+      "lat": 41.3754535,
+      "lon": 2.1300082,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 8986429399,
+      "type": "node",
+      "lat": 41.3747237,
+      "lon": 2.1711146,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 9122084219,
+      "type": "node",
+      "lat": 41.414488,
+      "lon": 2.1370516,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona",
+        "name:ca": "Endolla Barcelona",
+        "opening_hours": "24/7",
+        "operator": "Ajuntament de Barcelona"
+      }
+    },
+    {
+      "id": 9178826785,
+      "type": "node",
+      "lat": 41.3537471,
+      "lon": 2.1425301,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "carregador bus urb\u00e0",
+        "name:ca": "carregador bus urb\u00e0"
+      }
+    },
+    {
+      "id": 9217104800,
+      "type": "node",
+      "lat": 41.4199108,
+      "lon": 2.201213,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 9243979362,
+      "type": "node",
+      "lat": 41.365669,
+      "lon": 2.1386435,
+      "tags": {
+        "amenity": "charging_station",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 9368558631,
+      "type": "node",
+      "lat": 41.3971033,
+      "lon": 2.1832657,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 9416613695,
+      "type": "node",
+      "lat": 41.4456077,
+      "lon": 2.1906498,
+      "tags": {
+        "amenity": "charging_station",
+        "opening_hours": "24/7",
+        "operator": "Endolla",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50",
+        "socket:type2": "1",
+        "socket:type2:output": "22",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "50"
+      }
+    },
+    {
+      "id": 9460131817,
+      "type": "node",
+      "lat": 41.3861732,
+      "lon": 2.1167875,
+      "tags": {
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "3",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 9467075810,
+      "type": "node",
+      "lat": 41.3952703,
+      "lon": 2.1538927,
+      "tags": {
+        "amenity": "charging_station",
+        "ref": "11904"
+      }
+    },
+    {
+      "id": 9502166034,
+      "type": "node",
+      "lat": 41.381943,
+      "lon": 2.0481389,
+      "tags": {
+        "access": "yes",
+        "addr:city": "Sant Feliu de Llobregat",
+        "addr:housenumber": "43",
+        "addr:postcode": "08980",
+        "addr:street": "Carrer de Pi i Margall",
+        "amenity": "charging_station",
+        "brand": "Circuitor",
+        "capacity": "6",
+        "covered": "yes",
+        "fee": "no",
+        "maxstay": "2 hours",
+        "name": "Fotolinera de Sant Feliu de Llobregat",
+        "note": "App: EV Charge\nRellotge obligatori",
+        "opening_hours": "24/7",
+        "operator": "AMB",
+        "ref": "FL011",
+        "socket:type2": "6",
+        "socket:type2:output": "22 kW"
+      }
+    },
+    {
+      "id": 9515876517,
+      "type": "node",
+      "lat": 41.3932774,
+      "lon": 2.2029311,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 9515909717,
+      "type": "node",
+      "lat": 41.3821403,
+      "lon": 2.1916561,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 9623180212,
+      "type": "node",
+      "lat": 41.3952525,
+      "lon": 2.1538214,
+      "tags": {
+        "amenity": "charging_station",
+        "ref": "11904"
+      }
+    },
+    {
+      "id": 9652321898,
+      "type": "node",
+      "lat": 41.3840233,
+      "lon": 2.1019229,
+      "tags": {
+        "amenity": "charging_station",
+        "small_electric_vehicle": "yes"
+      }
+    },
+    {
+      "id": 9657887219,
+      "type": "node",
+      "lat": 41.4088243,
+      "lon": 2.2175482,
+      "tags": {
+        "amenity": "charging_station",
+        "name:en": "hilton charge station (for guests)"
+      }
+    },
+    {
+      "id": 9689305017,
+      "type": "node",
+      "lat": 41.4319817,
+      "lon": 2.1444477,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 9702318417,
+      "type": "node",
+      "lat": 41.3939489,
+      "lon": 2.1559879,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2"
+      }
+    },
+    {
+      "id": 9852462017,
+      "type": "node",
+      "lat": 41.397757,
+      "lon": 2.1628232,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Ajuntament de Barcelona"
+      }
+    },
+    {
+      "id": 9865539989,
+      "type": "node",
+      "lat": 41.4108972,
+      "lon": 2.1528747,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 9869670617,
+      "type": "node",
+      "lat": 41.419508,
+      "lon": 2.1839559,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 9875889718,
+      "type": "node",
+      "lat": 41.3813701,
+      "lon": 2.129233,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 9984773718,
+      "type": "node",
+      "lat": 41.3946828,
+      "lon": 2.1567499,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Silence. Battery Station"
+      }
+    },
+    {
+      "id": 10102698177,
+      "type": "node",
+      "lat": 41.408076,
+      "lon": 2.2117978,
+      "tags": {
+        "access": "customers",
+        "amenity": "charging_station",
+        "brand": "Tesla, Inc.",
+        "brand:wikidata": "Q478214",
+        "brand:wikipedia": "en:Tesla Supercharger",
+        "capacity": "1",
+        "name": "Tesla Destination Charger",
+        "operator": "Tesla",
+        "operator:wikidata": "Q478214",
+        "operator:wikipedia": "en:Tesla, Inc.",
+        "short_name": "Tesla",
+        "socket:type2": "1",
+        "socket:type2:output": "11kW"
+      }
+    },
+    {
+      "id": 10146665817,
+      "type": "node",
+      "lat": 41.423675,
+      "lon": 2.1791712,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona",
+        "name:ca": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 10175452696,
+      "type": "node",
+      "lat": 41.4195142,
+      "lon": 2.2270987,
+      "tags": {
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "operator": "Endesa",
+        "operator:wikidata": "Q1275336"
+      }
+    },
+    {
+      "id": 10178279375,
+      "type": "node",
+      "lat": 41.3823916,
+      "lon": 2.1836731,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 10249125209,
+      "type": "node",
+      "lat": 41.4030509,
+      "lon": 2.1657024,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 10262980872,
+      "type": "node",
+      "lat": 41.3512843,
+      "lon": 2.1306438,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 10554179709,
+      "type": "node",
+      "lat": 41.3599665,
+      "lon": 2.1332901,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 10579318465,
+      "type": "node",
+      "lat": 41.389375,
+      "lon": 2.1337107,
+      "tags": {
+        "access": "yes",
+        "addr:city": "Barcelona",
+        "addr:housenumber": "557",
+        "addr:postcode": "08029",
+        "addr:street": "Avinguda Diagonal",
+        "amenity": "charging_station",
+        "brand": "Tesla Supercharger",
+        "brand:wikidata": "Q17089620",
+        "brand:wikipedia": "en:Tesla Supercharger",
+        "capacity": "4",
+        "fee": "yes",
+        "layer": "-2",
+        "name": "Barcelona - L'Illa Diagonal Supercharger",
+        "not:brand:wikidata": "Q478214",
+        "opening_hours": "24/7",
+        "operator": "Tesla",
+        "operator:wikidata": "Q478214",
+        "operator:wikipedia": "en:Tesla, Inc.",
+        "ref:tesla": "BarcelonaUrbanessupercharger",
+        "short_name": "Tesla",
+        "socket:type2_combo": "4",
+        "socket:type2_combo:output": "125 kW",
+        "truck": "no",
+        "website": "https://www.tesla.com/findus/location/supercharger/BarcelonaUrbanessupercharger"
+      }
+    },
+    {
+      "id": 10782561751,
+      "type": "node",
+      "lat": 41.3778359,
+      "lon": 2.1644115,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "charge:conditional": "*",
+        "fee": "yes",
+        "maxstay": "30 minutes",
+        "name": "Endolla Barcelona",
+        "note": "Apps: smou, EV Charge, i altres compatibles. Hi ha dues places, una destinada a la rec\u00e0rrega i una altra destinada a esperar per recarregar. Durant l\u2019espera cal romandre al vehicle fins a poder recarregar-lo.",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747",
+        "payment:app": "yes",
+        "payment:credit_cards": "yes",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1"
+      }
+    },
+    {
+      "id": 10821433606,
+      "type": "node",
+      "lat": 41.4391593,
+      "lon": 2.1442208,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 10821558605,
+      "type": "node",
+      "lat": 41.4347791,
+      "lon": 2.1483738,
+      "tags": {
+        "addr:street": "Carrer de l'Arquitecte Moragas",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 10841410605,
+      "type": "node",
+      "lat": 41.3314435,
+      "lon": 2.0938351,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 10845626932,
+      "type": "node",
+      "lat": 41.373314,
+      "lon": 2.1785133,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 10870010911,
+      "type": "node",
+      "lat": 41.4269845,
+      "lon": 2.2103069,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 10881016305,
+      "type": "node",
+      "lat": 41.4058051,
+      "lon": 2.202248,
+      "tags": {
+        "access": "private",
+        "amenity": "charging_station",
+        "check_date": "2025-09-29"
+      }
+    },
+    {
+      "id": 10881108906,
+      "type": "node",
+      "lat": 41.3922547,
+      "lon": 2.1324037,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 10885781706,
+      "type": "node",
+      "lat": 41.428531,
+      "lon": 2.1936598,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "name": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 11135636005,
+      "type": "node",
+      "lat": 41.3758543,
+      "lon": 2.1511463,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 11135658072,
+      "type": "node",
+      "lat": 41.4195842,
+      "lon": 2.1014925,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11135658073,
+      "type": "node",
+      "lat": 41.4197573,
+      "lon": 2.101289,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11151083406,
+      "type": "node",
+      "lat": 41.4136586,
+      "lon": 2.1430365,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "brand": "Endolla Barcelona",
+        "bus": "no",
+        "capacity": "2",
+        "hgv": "no",
+        "moped": "yes",
+        "motorcar": "no",
+        "motorcycle": "yes",
+        "operator": "Endolla Barcelona",
+        "scooter": "yes"
+      }
+    },
+    {
+      "id": 11155423205,
+      "type": "node",
+      "lat": 41.4367209,
+      "lon": 2.1827437,
+      "tags": {
+        "amenity": "charging_station",
+        "opening_hours": "24/7",
+        "operator": "Endolla",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50",
+        "socket:schuko": "2",
+        "socket:schuko:output": "3.7",
+        "socket:type2": "1",
+        "socket:type2:output": "22",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "50"
+      }
+    },
+    {
+      "id": 11176179457,
+      "type": "node",
+      "lat": 41.4131259,
+      "lon": 2.2208411,
+      "tags": {
+        "access": "no",
+        "amenity": "charging_station",
+        "bus": "yes",
+        "name": "Bus TMB",
+        "operator": "TMB"
+      }
+    },
+    {
+      "id": 11228955322,
+      "type": "node",
+      "lat": 41.3929013,
+      "lon": 2.204157,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Endesa",
+        "operator:wikidata": "Q1275336",
+        "survey:date": "2023-09-30"
+      }
+    },
+    {
+      "id": 11255426834,
+      "type": "node",
+      "lat": 41.4018254,
+      "lon": 2.1567127,
+      "tags": {
+        "access": "customers",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "5",
+        "level": "-1",
+        "motorcar": "yes",
+        "socket:type2": "4"
+      }
+    },
+    {
+      "id": 11263006073,
+      "type": "node",
+      "lat": 41.3823269,
+      "lon": 2.1849916,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "1",
+        "name": "simon",
+        "survey:date": "2023-10-14"
+      }
+    },
+    {
+      "id": 11285594069,
+      "type": "node",
+      "lat": 41.4466958,
+      "lon": 2.2057058,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11302743069,
+      "type": "node",
+      "lat": 41.4370098,
+      "lon": 2.1694777,
+      "tags": {
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity:motorcar": "2",
+        "operator": "emovili"
+      }
+    },
+    {
+      "id": 11304593162,
+      "type": "node",
+      "lat": 41.4162725,
+      "lon": 2.1367037,
+      "tags": {
+        "amenity": "charging_station",
+        "survey:date": "2023-11-01"
+      }
+    },
+    {
+      "id": 11309225409,
+      "type": "node",
+      "lat": 41.4546091,
+      "lon": 2.2053169,
+      "tags": {
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "capacity:bicycle": "2",
+        "capacity:motorcar": "4",
+        "fee": "yes",
+        "operator": "AMB Electrolineres"
+      }
+    },
+    {
+      "id": 11329535770,
+      "type": "node",
+      "lat": 41.3972739,
+      "lon": 2.1404229,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11337787071,
+      "type": "node",
+      "lat": 41.3300436,
+      "lon": 2.1040575,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11347974969,
+      "type": "node",
+      "lat": 41.3681551,
+      "lon": 2.1877293,
+      "tags": {
+        "amenity": "charging_station",
+        "bus": "designated",
+        "motor_vehicle": "no",
+        "name": "bus"
+      }
+    },
+    {
+      "id": 11363689669,
+      "type": "node",
+      "lat": 41.3876688,
+      "lon": 2.1488469,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "12",
+        "operator": "Diputaci\u00f3 Barcelona"
+      }
+    },
+    {
+      "id": 11431712969,
+      "type": "node",
+      "lat": 41.4423387,
+      "lon": 2.1973638,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 11462158569,
+      "type": "node",
+      "lat": 41.4304168,
+      "lon": 2.1457364,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 11462198869,
+      "type": "node",
+      "lat": 41.4197691,
+      "lon": 2.1402493,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11499679869,
+      "type": "node",
+      "lat": 41.4241199,
+      "lon": 2.1349999,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11703474569,
+      "type": "node",
+      "lat": 41.4017935,
+      "lon": 2.150873,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 11703492269,
+      "type": "node",
+      "lat": 41.4053478,
+      "lon": 2.1499578,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "1",
+        "name": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 11736408569,
+      "type": "node",
+      "lat": 41.356275,
+      "lon": 2.1391292,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11736546269,
+      "type": "node",
+      "lat": 41.3683307,
+      "lon": 2.1276391,
+      "tags": {
+        "access": "private",
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11763341870,
+      "type": "node",
+      "lat": 41.3993122,
+      "lon": 2.1714477,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2"
+      }
+    },
+    {
+      "id": 11789621870,
+      "type": "node",
+      "lat": 41.369755,
+      "lon": 2.1074688,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11813392572,
+      "type": "node",
+      "lat": 41.3944794,
+      "lon": 2.1694081,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11821231569,
+      "type": "node",
+      "lat": 41.4152958,
+      "lon": 2.2272908,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11821231669,
+      "type": "node",
+      "lat": 41.4150107,
+      "lon": 2.2270319,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11824327470,
+      "type": "node",
+      "lat": 41.4002843,
+      "lon": 2.1739883,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11824332869,
+      "type": "node",
+      "lat": 41.4002531,
+      "lon": 2.1738539,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11824332969,
+      "type": "node",
+      "lat": 41.4002707,
+      "lon": 2.1739283,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 11925288823,
+      "type": "node",
+      "lat": 41.4178966,
+      "lon": 2.2245143,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Electrolineres AMB",
+        "operator": "AMB"
+      }
+    },
+    {
+      "id": 12064754759,
+      "type": "node",
+      "lat": 41.367582,
+      "lon": 2.0785598,
+      "tags": {
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "operator": "Repsol",
+        "operator:wikidata": "Q174747"
+      }
+    },
+    {
+      "id": 12082772284,
+      "type": "node",
+      "lat": 41.3535703,
+      "lon": 2.1201692,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Bus"
+      }
+    },
+    {
+      "id": 12222140401,
+      "type": "node",
+      "lat": 41.3616122,
+      "lon": 2.1189609,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "name": "AMB electrolineres",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "operator:short": "AMB",
+        "operator:wikidata": "Q4859869"
+      }
+    },
+    {
+      "id": 12290293501,
+      "type": "node",
+      "lat": 41.3595677,
+      "lon": 2.0773323,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 12317710701,
+      "type": "node",
+      "lat": 41.4843214,
+      "lon": 2.1879664,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 12328367401,
+      "type": "node",
+      "lat": 41.3856796,
+      "lon": 2.1518991,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "1",
+        "charge:conditional": "*",
+        "fee": "yes",
+        "maxstay": "30 minutes",
+        "name": "Endolla Barcelona",
+        "note": "Apps: smou, EV Charge, i altres compatibles.\nHi ha dues places, una destinada a la rec\u00e0rrega i una altra destinada a esperar per recarregar. Durant l\u2019espera cal romandre al vehicle fins a poder recarregar-lo.",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747",
+        "payment:app": "yes",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1"
+      }
+    },
+    {
+      "id": 12458587103,
+      "type": "node",
+      "lat": 41.3794813,
+      "lon": 2.139517,
+      "tags": {
+        "amenity": "charging_station",
+        "level": "1"
+      }
+    },
+    {
+      "id": 12458592101,
+      "type": "node",
+      "lat": 41.3796695,
+      "lon": 2.1402633,
+      "tags": {
+        "amenity": "charging_station",
+        "level": "1"
+      }
+    },
+    {
+      "id": 12459458444,
+      "type": "node",
+      "lat": 41.3167155,
+      "lon": 2.0700595,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Moeve",
+        "brand:-2024": "Cepsa",
+        "brand:wikidata": "Q608819",
+        "capacity": "2",
+        "fee": "yes",
+        "operator:-2024": "Cepsa",
+        "operator:wikidata:-2024": "Q608819",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "150 kW"
+      }
+    },
+    {
+      "id": 12495524571,
+      "type": "node",
+      "lat": 41.4698809,
+      "lon": 2.0875747,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "capacity": "1",
+        "covered": "no",
+        "fee": "no",
+        "maxstay": "2 hours",
+        "note": "App: Estebanell mobilitat",
+        "operator": "estebanell",
+        "socket:type2": "1",
+        "socket:type2:output": "22 kW",
+        "website": "https://seu.santcugat.cat/seu/ProcedimientoTabs.aspx?tab=1&idProc=161&idnct=593&x=Q2rfsWVxeCUOSBi0sdOQCw"
+      }
+    },
+    {
+      "id": 12498633503,
+      "type": "node",
+      "lat": 41.377501,
+      "lon": 2.0885094,
+      "tags": {
+        "access": "yes",
+        "addr:city": "Esplugues de Llobregat",
+        "addr:housenumber": "5",
+        "addr:postcode": "08950",
+        "addr:street": "Pla\u00e7a de Santa Magdalena",
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "brand": "Circuitor",
+        "capacity": "4",
+        "covered": "yes",
+        "fee": "no",
+        "maxstay": "2 hours",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "name": "Fotolinera d'Esplugues de Llobregat",
+        "note": "App: EV Charge\nRellotge obligatori",
+        "opening_hours": "24/7",
+        "operator": "AMB",
+        "ref": "FL012",
+        "socket:schuko": "1",
+        "socket:schuko:output": "3.7 kW",
+        "socket:type2": "1",
+        "socket:type2:output": "7.4 kW"
+      }
+    },
+    {
+      "id": 12498704846,
+      "type": "node",
+      "lat": 41.3488101,
+      "lon": 2.041947,
+      "tags": {
+        "access": "yes",
+        "addr:city": "Sant Boi de Llobregat",
+        "addr:housenumber": "6",
+        "addr:postcode": "08830",
+        "addr:street": "Carrer Josep Torres i Bages",
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "brand": "Circuitor",
+        "capacity": "4",
+        "covered": "yes",
+        "fee": "no",
+        "maxstay": "2 hours",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "name": "Fotolinera de Sant Boi de Llobregat",
+        "note": "App: EV Charge\nRellotge obligatori",
+        "opening_hours": "24/7",
+        "operator": "AMB",
+        "ref": "FL007",
+        "socket:schuko": "1",
+        "socket:schuko:output": "3.7 kW",
+        "socket:type2": "3",
+        "socket:type2:output": "7.4 kW"
+      }
+    },
+    {
+      "id": 12498770146,
+      "type": "node",
+      "lat": 41.3769117,
+      "lon": 2.074558,
+      "tags": {
+        "access": "yes",
+        "addr:city": "Sant Just Desvern",
+        "addr:housenumber": "10",
+        "addr:postcode": "08960",
+        "addr:street": "Avinguda de la Generalitat de Catalunya",
+        "amenity": "charging_station",
+        "brand": "Circuitor",
+        "capacity": "4",
+        "covered": "yes",
+        "fee": "no",
+        "maxstay": "2 hours",
+        "name": "Fotolinera de Sant Just Desvern",
+        "note": "App: EV Charge\nRellotge obligatori",
+        "opening_hours": "24/7",
+        "operator": "AMB",
+        "ref": "FL015",
+        "socket:type2": "4",
+        "socket:type2:output": "7.4 kW"
+      }
+    },
+    {
+      "id": 12499156691,
+      "type": "node",
+      "lat": 41.3948698,
+      "lon": 2.1317334,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "charge:conditional": "*",
+        "fee": "yes",
+        "maxstay": "30 minutes",
+        "note": "Apps: smou, EV Charge, i altres compatibles.\nHi ha dues places, una destinada a la rec\u00e0rrega i una altra destinada a esperar per recarregar. Durant l\u2019espera cal romandre al vehicle fins a poder recarregar-lo.",
+        "operator": "Endolla Barcelona",
+        "payment:app": "yes",
+        "payment:credit_cards": "yes",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1"
+      }
+    },
+    {
+      "id": 12500549466,
+      "type": "node",
+      "lat": 41.3874104,
+      "lon": 2.0621946,
+      "tags": {
+        "access": "yes",
+        "addr:city": "Sant Just Desvern",
+        "addr:postcode": "08960",
+        "addr:street": "Carrer de Maria Montessori",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "brand": "Circuitor",
+        "capacity": "4",
+        "covered": "yes",
+        "fee": "no",
+        "maxstay": "2 hours",
+        "name": "Fotolinera 2 de Sant Just Desvern",
+        "opening_hours": "24/7",
+        "operator": "AMB",
+        "socket:type2": "4",
+        "socket:type2:output": "22 kW"
+      }
+    },
+    {
+      "id": 12504078515,
+      "type": "node",
+      "lat": 41.3580605,
+      "lon": 2.0721225,
+      "tags": {
+        "access": "yes",
+        "addr:city": "Cornell\u00e0 de Llobregat",
+        "addr:postcode": "08940",
+        "addr:street": "Carrer de Sevilla",
+        "amenity": "charging_station",
+        "brand": "Circuitor",
+        "capacity": "4",
+        "covered": "yes",
+        "fee": "yes",
+        "maxstay": "30 minutes",
+        "name": "Fotolinera de Cornell\u00e0",
+        "note": "App: AMB electrolineres",
+        "opening_hours": "24/7",
+        "operator": "\u00c0rea Metropolitana de Barcelona",
+        "operator:short": "AMB",
+        "operator:wikidata": "Q4859869",
+        "payment:app": "yes",
+        "ref": "FL004",
+        "socket:schuko": "1",
+        "socket:schuko:output": "2.3 kW",
+        "socket:type2": "3",
+        "socket:type2:output": "7.4kW"
+      }
+    },
+    {
+      "id": 12541084801,
+      "type": "node",
+      "lat": 41.4224117,
+      "lon": 2.2099241,
+      "tags": {
+        "access": "no",
+        "amenity": "charging_station",
+        "note": "carregador bus"
+      }
+    },
+    {
+      "id": 12541130601,
+      "type": "node",
+      "lat": 41.4270522,
+      "lon": 2.2116065,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 12542177410,
+      "type": "node",
+      "lat": 41.4223537,
+      "lon": 2.2101672,
+      "tags": {
+        "access": "no",
+        "amenity": "charging_station",
+        "note": "carregador bus"
+      }
+    },
+    {
+      "id": 12699149401,
+      "type": "node",
+      "lat": 41.3631759,
+      "lon": 2.0836191,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 12787731601,
+      "type": "node",
+      "lat": 41.3964173,
+      "lon": 2.1751925,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 12856945901,
+      "type": "node",
+      "lat": 41.4084854,
+      "lon": 2.1614762,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "name": "Endolla Barcelona. 2 places"
+      }
+    },
+    {
+      "id": 12989092002,
+      "type": "node",
+      "lat": 41.4297262,
+      "lon": 2.2167014,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 12991256502,
+      "type": "node",
+      "lat": 41.4325751,
+      "lon": 2.2052774,
+      "tags": {
+        "amenity": "charging_station",
+        "brand": "Repsol",
+        "fee": "yes"
+      }
+    },
+    {
+      "id": 12991258001,
+      "type": "node",
+      "lat": 41.4331113,
+      "lon": 2.204258,
+      "tags": {
+        "access": "private",
+        "amenity": "charging_station",
+        "name": "Urbaser"
+      }
+    },
+    {
+      "id": 13048324872,
+      "type": "node",
+      "lat": 41.3582295,
+      "lon": 2.1423498,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 13070256417,
+      "type": "node",
+      "lat": 41.4586284,
+      "lon": 2.2271808,
+      "tags": {
+        "amenity": "charging_station",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      }
+    },
+    {
+      "id": 13083889801,
+      "type": "node",
+      "lat": 41.3679132,
+      "lon": 2.0833017,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 13099889201,
+      "type": "node",
+      "lat": 41.4296627,
+      "lon": 2.216784,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 13141537152,
+      "type": "node",
+      "lat": 41.4156681,
+      "lon": 2.1807719,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "operator": "Wenea",
+        "operator:wikidata": "Q127503074",
+        "socket:type2_cable": "3",
+        "socket:type2_cable:output": "7.4 kW"
+      }
+    },
+    {
+      "id": 13146692477,
+      "type": "node",
+      "lat": 41.4133951,
+      "lon": 2.2264292,
+      "tags": {
+        "amenity": "charging_station",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      }
+    },
+    {
+      "id": 13238540502,
+      "type": "node",
+      "lat": 41.367518,
+      "lon": 2.1880541,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "6",
+        "fee": "yes",
+        "operator": "Atlante",
+        "operator:wikidata": "Q126913632",
+        "socket:type2_combo": "6",
+        "socket:type2_combo:output": "120 kW"
+      }
+    },
+    {
+      "id": 13246132848,
+      "type": "node",
+      "lat": 41.3784102,
+      "lon": 2.1763444,
+      "tags": {
+        "amenity": "charging_station",
+        "covered": "yes",
+        "fee": "yes",
+        "layer": "-1",
+        "level": "-1",
+        "location": "Interior parking",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "name": "Interparking Les Rambles",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "id": 13255418901,
+      "type": "node",
+      "lat": 41.3730853,
+      "lon": 2.1338919,
+      "tags": {
+        "access": "no",
+        "amenity": "charging_station",
+        "operator": "TMB"
+      }
+    },
+    {
+      "id": 13255667801,
+      "type": "node",
+      "lat": 41.3684291,
+      "lon": 2.1274676,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 13282173109,
+      "type": "node",
+      "lat": 41.3810464,
+      "lon": 2.1421139,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Endolla Barcelona",
+        "opening_hours": "24/7",
+        "operator": "Endolla Barcelona",
+        "operator:wikidata": "Q129811747"
+      }
+    },
+    {
+      "id": 13284976901,
+      "type": "node",
+      "lat": 41.4447441,
+      "lon": 2.1743268,
+      "tags": {
+        "amenity": "charging_station",
+        "opening_hours": "24/7",
+        "operator": "Endolla"
+      }
+    },
+    {
+      "id": 13316203365,
+      "type": "node",
+      "lat": 41.4197033,
+      "lon": 2.2160521,
+      "tags": {
+        "amenity": "charging_station",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      }
+    },
+    {
+      "id": 13326959301,
+      "type": "node",
+      "lat": 41.4343445,
+      "lon": 2.1504269,
+      "tags": {
+        "amenity": "charging_station",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "id": 13337938901,
+      "type": "node",
+      "lat": 41.4117137,
+      "lon": 2.2041344,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 13356106901,
+      "type": "node",
+      "lat": 41.434499,
+      "lon": 2.1919512,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Parking indigo Can Fabra",
+        "opening_hours": "24/7",
+        "operator": "TotalEnergies",
+        "socket:type2": "2",
+        "socket:type2:output": "7"
+      }
+    },
+    {
+      "id": 13356227102,
+      "type": "node",
+      "lat": 41.4405966,
+      "lon": 2.1999781,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Nissan San Andr\u00e9s de Palomar",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "50"
+      }
+    },
+    {
+      "id": 13356227103,
+      "type": "node",
+      "lat": 41.4440717,
+      "lon": 2.2277055,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "bp La Salut",
+        "operator": "Iberdrola | bp pulse",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "150"
+      }
+    },
+    {
+      "id": 13356228301,
+      "type": "node",
+      "lat": 41.4300544,
+      "lon": 2.1729404,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Parking indigo Mercat Merce",
+        "operator": "TotalEnergies",
+        "socket:type2": "2",
+        "socket:type2:output": "7"
+      }
+    },
+    {
+      "id": 13356228401,
+      "type": "node",
+      "lat": 41.4406262,
+      "lon": 2.1972951,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "CC Westfield La Maquinista",
+        "operator": "Wenea",
+        "socket:type2_cable": "8",
+        "socket:type2_cable:output": "22"
+      }
+    },
+    {
+      "id": 13356241701,
+      "type": "node",
+      "lat": 41.4435395,
+      "lon": 2.170776,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "bp Via Favencia",
+        "operator": "Iberdrola | bp pulse",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "150"
+      }
+    },
+    {
+      "id": 13357452201,
+      "type": "node",
+      "lat": 41.4100298,
+      "lon": 2.1772015,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Interparking Hispania",
+        "opening_hours": "24/7",
+        "socket:type2": "8",
+        "socket:type2:output": "7"
+      }
+    },
+    {
+      "id": 13357458601,
+      "type": "node",
+      "lat": 41.4233671,
+      "lon": 2.1918923,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Eranovum",
+        "opening_hours": "Mo-Sa 09:00-21:00",
+        "operator": "Eranovum",
+        "socket:type2_cable": "3",
+        "socket:type2_cable:output": "7.4",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "30"
+      }
+    },
+    {
+      "id": 13379045640,
+      "type": "node",
+      "lat": 41.378993,
+      "lon": 2.1701394,
+      "tags": {
+        "access": "customers",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "fee": "yes",
+        "layer": "-1",
+        "name": "Aparcament Illa Raval",
+        "operator": "Endesa X",
+        "operator:wikidata": "Q104874542",
+        "socket:type2": "4",
+        "socket:type2:output": "22 kW"
+      }
+    },
+    {
+      "id": 13389038917,
+      "type": "node",
+      "lat": 41.490964,
+      "lon": 2.1827454,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Electra",
+        "brand:wikidata": "Q128592938",
+        "capacity": "4",
+        "fee": "yes",
+        "name": "Electra - ApartHotel Montcada",
+        "operator": "Electra",
+        "operator:wikidata": "Q128592938",
+        "socket:type2_combo": "4",
+        "socket:type2_combo:output": "300 kW"
+      }
+    },
+    {
+      "id": 13401774404,
+      "type": "node",
+      "lat": 41.3535966,
+      "lon": 2.0928761,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Electra",
+        "brand:wikidata": "Q128592938",
+        "capacity": "4",
+        "fee": "yes",
+        "name": "Electra - Cornell\u00e0 de Llobregat - Ayafuel Ferrocarrils Catalans",
+        "operator": "Electra",
+        "operator:wikidata": "Q128592938",
+        "socket:type2_combo": "4",
+        "socket:type2_combo:output": "150 kW"
+      }
+    },
+    {
+      "id": 13431437624,
+      "type": "node",
+      "lat": 41.3898646,
+      "lon": 2.1379051,
+      "tags": {
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity:motorcar": "3",
+        "operator": "Endolla Barcelona"
+      }
+    },
+    {
+      "id": 13441879101,
+      "type": "node",
+      "lat": 41.4476721,
+      "lon": 2.1884306,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 13444804901,
+      "type": "node",
+      "lat": 41.3924779,
+      "lon": 2.1323876,
+      "tags": {
+        "amenity": "charging_station",
+        "name": "Repsol"
+      }
+    },
+    {
+      "id": 13472935101,
+      "type": "node",
+      "lat": 41.4328019,
+      "lon": 2.206934,
+      "tags": {
+        "addr:housenumber": "102",
+        "addr:street": "Carrer de Santander",
+        "amenity": "charging_station",
+        "operator": "Repsol"
+      }
+    },
+    {
+      "id": 13510488349,
+      "type": "node",
+      "lat": 41.3318035,
+      "lon": 2.1351824,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Atlante",
+        "operator:wikidata": "Q126913632",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "150 kW"
+      }
+    },
+    {
+      "id": 13510527277,
+      "type": "node",
+      "lat": 41.3647545,
+      "lon": 2.1862397,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Atlante",
+        "operator:wikidata": "Q126913632",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "60 kW"
+      }
+    },
+    {
+      "id": 13513865001,
+      "type": "node",
+      "lat": 41.3456452,
+      "lon": 2.1092025,
+      "tags": {
+        "access": "customers",
+        "amenity": "charging_station",
+        "charging_station": "battery_swapping",
+        "operator": "Acciona"
+      }
+    },
+    {
+      "id": 13519465522,
+      "type": "node",
+      "lat": 41.4336059,
+      "lon": 2.0781504,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "fee": "yes",
+        "operator": "Repsol",
+        "operator:wikidata": "Q174747",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50 kW",
+        "socket:type2": "1",
+        "socket:type2:output": "43 kW",
+        "socket:type2_combo": "1;2",
+        "socket:type2_combo:output": "50 kW;150 kW"
+      }
+    },
+    {
+      "id": 13528394901,
+      "type": "node",
+      "lat": 41.4471703,
+      "lon": 2.1952274,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 13569242646,
+      "type": "node",
+      "lat": 41.3465,
+      "lon": 2.1118991,
+      "tags": {
+        "access": "customers",
+        "amenity": "charging_station",
+        "charging_station": "battery_swapping",
+        "operator": "Acciona"
+      }
+    },
+    {
+      "id": 13572777014,
+      "type": "node",
+      "lat": 41.3899175,
+      "lon": 2.1605752,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Electra",
+        "brand:wikidata": "Q128592938",
+        "capacity": "4",
+        "fee": "yes",
+        "name": "Electra -  Barcelona - Parking Condal",
+        "opening_hours": "Mo-Su 06:00-01:00",
+        "operator": "Electra",
+        "operator:wikidata": "Q128592938",
+        "socket:type2_combo": "2;2",
+        "socket:type2_combo:output": "150 kW;50 kW"
+      }
+    },
+    {
+      "id": 13720165201,
+      "type": "node",
+      "lat": 41.4371671,
+      "lon": 2.1798597,
+      "tags": {
+        "amenity": "charging_station"
+      }
+    },
+    {
+      "id": 1350882380,
+      "type": "way",
+      "lat": 41.3576345,
+      "lon": 2.1018062,
+      "tags": {
+        "access": "yes",
+        "addr:city": "L'Hospitalet de Llobregat",
+        "addr:housenumber": "312",
+        "addr:postcode": "08901",
+        "addr:street": "Avinguda Carrilet",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "bicycle": "yes",
+        "brand": "Circuitor",
+        "capacity": "4",
+        "covered": "yes",
+        "fee": "no",
+        "maxstay": "2 hours",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "name": "Fotolinera de l'Hospitalet de Llobregat",
+        "note": "App: EV Charge\nRellotge obligatori",
+        "opening_hours": "24/7",
+        "operator": "AMB",
+        "ref": "FL003",
+        "socket:schuko": "2",
+        "socket:schuko:output": "3,7kW",
+        "socket:type2": "2",
+        "socket:type2:output": "22kW"
+      }
+    }
+  ]
+}

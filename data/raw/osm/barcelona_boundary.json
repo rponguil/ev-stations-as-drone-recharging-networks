@@ -1,0 +1,18 @@
+{
+  "city": "Barcelona",
+  "query": "Barcelona, Spain",
+  "bbox": {
+    "lon_min": 2.0524977,
+    "lat_min": 41.3170353,
+    "lon_max": 2.2283555,
+    "lat_max": 41.4679135
+  },
+  "area_km2": 180.3,
+  "centroid": {
+    "lat": 41.39980517869118,
+    "lon": 2.151000720226856
+  },
+  "source": "OpenStreetMap via OSMnx",
+  "license": "ODbL 1.0",
+  "retrieved": "2026-04-10"
+}

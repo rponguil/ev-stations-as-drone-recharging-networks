@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Code and processed data for: Mapping EV Charging Infrastructure as Drone Recharging Networks: A European Multi-City Spatial Analysis"
+authors:
+  - given-names: Ronald
+    family-names: Ponguillo-Intriago
+    orcid: "https://orcid.org/0000-0002-7554-8367"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/rponguil/ev-stations-as-drone-recharging-networks"
+abstract: >-
+  Spatial coverage analysis of public EV charging infrastructure as a candidate drone recharging network across five European cities.
