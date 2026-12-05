@@ -1,0 +1,6 @@
+city,cells_intersecting_city,cells_populated,pop_admin_areal,pop_admin_centroid,pop_analysis_areal,pop_analysis_centroid,pop_never_queried_areal,pct_pop_never_queried,analysis_area_km2,density_analysis_per_km2,area_cov_R1km_pct,pop_cov_R1km_pct,pop_cov_R1km_centroid_pct,pop_uncov_R1km,area_cov_R2km_pct,pop_cov_R2km_pct,pop_cov_R2km_centroid_pct,pop_uncov_R2km,area_cov_R3km_pct,pop_cov_R3km_pct,pop_cov_R3km_centroid_pct,pop_uncov_R3km
+ghent,213,192,264454,264112,262699,262376,1755,0.664,140.8,1866,71.286,95.382,95.91,12131,91.872,99.069,99.139,2445,99.756,99.96,100.0,106
+amsterdam,281,228,869756,878897,869756,878897,0,0.0,219.502,3962,67.721,94.413,95.774,48591,86.378,99.929,99.958,619,91.107,99.962,99.963,333
+barcelona,146,114,1609742,1615497,1609742,1615497,0,0.0,101.339,15885,80.218,98.253,97.55,28129,97.183,99.928,99.441,1155,99.939,100.0,100.0,0
+berlin,1016,908,3532153,3546763,3493640,3510040,38514,1.09,808.739,4320,68.675,92.933,93.197,246880,87.529,98.845,98.932,40355,95.883,99.797,99.875,7083
+lisbon,113,100,552244,565704,552244,565704,0,0.0,86.848,6359,99.408,99.999,99.996,5,100.0,100.0,100.0,0,100.0,100.0,100.0,0
