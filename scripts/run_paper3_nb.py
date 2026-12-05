@@ -560,7 +560,9 @@ lines.append("Two denominators appear in this table. Rates---density, power-tag 
              "boundary still covers area inside it, over the analysis area (the "
              "administrative polygon intersected with the queried disk); the last row "
              "gives coverage over the full administrative polygon, in which the "
-             "never-queried strip of Ghent and Berlin counts as uncovered. The two "
+             "never-queried strip of Ghent and Berlin receives no stations of its "
+             "own and is covered only where stations inside the disk reach into it. "
+             "The two "
              "coincide for Amsterdam, Barcelona and Lisbon, whose polygons lie entirely "
              "within their queried disk.")
 lines.append("\\end{minipage}")
