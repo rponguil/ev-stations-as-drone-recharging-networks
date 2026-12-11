@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Paper 3 -- how much do the results depend on OpenStreetMap as the only register?
+How much do the results depend on OpenStreetMap as the only register?
 
 Re-runs the site count, the area coverage at R = 1 km and 2 km, the greedy set
 cover and the pad cost per covered km2 on three station sets per city:
@@ -9,14 +9,14 @@ cover and the pad cost per covered km2 on three station sets per city:
   OCM      the Open Charge Map snapshot in data/thirdparty/ocm/ (not
            redistributed; see scripts/fetch_ocm_snapshot.py);
   OSM+OCM  the union of both, merged with the same 50 m single-linkage rule.
-Same rules as run_paper3_nb.py and paper3_policy_analysis.py: EPSG:3035,
+Same rules as run_coverage_nb.py and policy_analysis.py: EPSG:3035,
 analysis area = administrative polygon clipped to the query disk, 150 m grid,
 R = 1 km, run until no site adds coverage, five grid origins, pad cost EUR 2,000-5,000
 per site; pads and cost are reported at 90% of the maximum reach and at the maximum.
 
-Writes data/processed/paper3/source_sensitivity.csv.
+Writes data/processed/coverage/source_sensitivity.csv.
 Run from the repository root:
-    python3 scripts/paper3_source_sensitivity.py [--ocm-dir DIR]
+    python3 scripts/source_sensitivity.py [--ocm-dir DIR]
 DIR defaults to data/thirdparty/ocm (where fetch_ocm_snapshot.py writes).
 """
 import argparse, json
@@ -29,7 +29,7 @@ from scipy.spatial.distance import pdist
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW, OCM = ROOT / "data" / "raw", ROOT / "data" / "thirdparty" / "ocm"
-OUT = ROOT / "data" / "processed" / "paper3" / "source_sensitivity.csv"
+OUT = ROOT / "data" / "processed" / "coverage" / "source_sensitivity.csv"
 PROJ, DEDUP, GRID, R_SC = "EPSG:3035", 50, 150, 1000
 OFFSETS = [0.0, 0.2, 0.4, 0.6, 0.8]
 PAD_LO, PAD_HI = 2000, 5000
@@ -102,7 +102,7 @@ def main():
             g0, n0 = runs[0]
             reach0 = reach[0]
             reach90_0 = 100 * np.cumsum(g0)[k90[0] - 1] / n0
-            km2 = round(reach0, 1) / 100 * area        # rounded reach, as paper3_policy_analysis.py
+            km2 = round(reach0, 1) / 100 * area        # rounded reach, as policy_analysis.py
             km2_90 = round(reach90_0, 1) / 100 * area
             rows.append({
                 "city": city, "source": name, "sites_dedup": len(xy), "sites_in_city": inside,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paper 3 -- re-derive the headline geometry from the raw OSM snapshots.
+"""Re-derive the headline geometry from the raw OSM snapshots.
 
 This is deliberately NOT a re-run of the analysis notebook. It reads only
 data/raw/ (the Overpass station snapshots and the boundary GeoJSONs) and
@@ -21,7 +21,7 @@ will not reproduce the notebook to the last decimal; agreement to about
 else -- counts, areas, never-queried fraction, NN quantiles -- must match
 exactly, and does.
 
-Usage:  python3 paper3_independent_check.py [--grid 150] [--repo-root DIR]
+Usage:  python3 independent_check.py [--grid 150] [--repo-root DIR]
 """
 import argparse
 import json

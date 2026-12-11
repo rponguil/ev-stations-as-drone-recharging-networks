@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Download the Open Charge Map (OCM) snapshot used by the data-source sensitivity
-check (scripts/paper3_source_sensitivity.py).
+check (scripts/source_sensitivity.py).
 
 OCM is a second, independent register of EV charging points. It is NOT
 redistributed here: part of it comes from providers whose licences do not allow
@@ -9,7 +9,7 @@ redistribution (e.g. CC BY-NC-SA 3.0, or redistribution by agreement). The
 SHA-256 of the five files used in the paper are recorded at the end of
 CHECKSUMS.sha256; a fresh download will differ from them, because OCM changes
 over time, and the paper's numbers are those in
-data/processed/paper3/source_sensitivity.csv.
+data/processed/coverage/source_sensitivity.csv.
 
 The OCM API needs a free key (https://openchargemap.org/site/develop/api).
 Usage:

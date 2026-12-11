@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Paper 3 -- policy analyses that the coverage map alone does not support.
+Policy analyses that the coverage map alone does not support.
 
 Two questions the coverage percentages leave open, both computable from the data
 already in the repository:
@@ -21,10 +21,10 @@ already in the repository:
      neighbour distances cannot answer that, so we count the connected components of the
      graph whose edges join sites at most d apart, for several hop limits d.
 
-Reads data/processed/paper3/setcover_results.json and setcover_curve.csv (written by
-scripts/run_paper3_nb.py). Writes radial_coverage.csv, cost_benefit.csv, connectivity.csv,
-fig7_radial_gaps.pdf and fig8_setcover_curve.pdf to data/processed/paper3/.
-Run from the repository root:  python3 scripts/paper3_policy_analysis.py
+Reads data/processed/coverage/setcover_results.json and setcover_curve.csv (written by
+scripts/run_coverage_nb.py). Writes radial_coverage.csv, cost_benefit.csv, connectivity.csv,
+fig7_radial_gaps.pdf and fig8_setcover_curve.pdf to data/processed/coverage/.
+Run from the repository root:  python3 scripts/policy_analysis.py
 """
 import json, os, math
 import numpy as np, pandas as pd, geopandas as gpd
@@ -38,7 +38,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 CS   = os.path.join(ROOT, "data", "raw", "charging_stations")
 OSM  = os.path.join(ROOT, "data", "raw", "osm")
-OUT  = os.path.join(ROOT, "data", "processed", "paper3")
+OUT  = os.path.join(ROOT, "data", "processed", "coverage")
 PROJ = "EPSG:3035"
 CITIES = ["ghent", "amsterdam", "barcelona", "berlin", "lisbon"]
 COLORS = ["#1565C0", "#2E7D32", "#C62828", "#6A1B9A", "#E65100"]

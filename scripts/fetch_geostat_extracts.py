@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Rebuild the five city extracts of the Eurostat Census 2021 population grid that
-scripts/paper3_population_coverage.py reads (data/raw/population/).
+scripts/population_coverage.py reads (data/raw/population/).
 
 Source: Eurostat, GISCO, "Census 2021 population grid", version 3 (data received
 22 January 2025, labelled final; archive dated 19 June 2026),

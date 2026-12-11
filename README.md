@@ -24,35 +24,35 @@ Run every command from the repository root.
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/download_data.py            # verify the inputs against CHECKSUMS.sha256
-python scripts/run_paper3_nb.py            # the notebook as a script: Tables 1, 4, 5, Figures 1-6,
+python scripts/run_coverage_nb.py            # the notebook as a script: Tables 1, 4, 5, Figures 1-6,
                                            # set cover (setcover_results.json, setcover_curve.csv)
-python scripts/paper3_policy_analysis.py   # radial profile, pad cost, connectivity (Figures 7-8)
-python scripts/paper3_population_coverage.py  # coverage weighted by resident population (Table 3)
-python scripts/paper3_independent_check.py # re-derives Table 1 by a separate code path
+python scripts/policy_analysis.py   # radial profile, pad cost, connectivity (Figures 7-8)
+python scripts/population_coverage.py  # coverage weighted by resident population (Table 3)
+python scripts/independent_check.py # re-derives Table 1 by a separate code path
 ```
 
-`scripts/run_paper3_nb.py` is generated from `notebooks/paper3_01_coverage_analysis.ipynb`
-by `scripts/build_paper3_nb_script.py`, so the two cannot drift; the notebook can also be run
-in Jupyter. Figures are written to `data/processed/paper3/`; the copies used in the paper are
-in `results/`. `paper3_policy_analysis.py` reads the set-cover outputs, so it runs after the
-notebook; `paper3_population_coverage.py` reuses its station and polygon loading.
+`scripts/run_coverage_nb.py` is generated from `notebooks/01_coverage_analysis.ipynb`
+by `scripts/build_nb_script.py`, so the two cannot drift; the notebook can also be run
+in Jupyter. Figures are written to `data/processed/coverage/`; the copies used in the paper are
+in `results/`. `policy_analysis.py` reads the set-cover outputs, so it runs after the
+notebook; `population_coverage.py` reuses its station and polygon loading.
 
-| Output (`data/processed/paper3/`) | Produced by | Used in the paper |
+| Output (`data/processed/coverage/`) | Produced by | Used in the paper |
 |---|---|---|
 | `table1_summary.csv`, `table2_charging_times.csv`, `gap_analysis.csv` | notebook | Tables 1, 4 and 5 |
 | `setcover_results.json`, `setcover_curve.csv` | notebook | Table 6, Figure 8 |
-| `radial_coverage.csv`, `cost_benefit.csv`, `connectivity.csv` | `paper3_policy_analysis.py` | Section 4.4, Tables 2 and 6, Figure 7 |
-| `population_coverage.csv`, `population_gaps.csv` | `paper3_population_coverage.py` | Section 4.5, Table 3 |
-| `source_sensitivity.csv` | `paper3_source_sensitivity.py` | Table 7 |
+| `radial_coverage.csv`, `cost_benefit.csv`, `connectivity.csv` | `policy_analysis.py` | Section 4.4, Tables 2 and 6, Figure 7 |
+| `population_coverage.csv`, `population_gaps.csv` | `population_coverage.py` | Section 4.5, Table 3 |
+| `source_sensitivity.csv` | `source_sensitivity.py` | Table 7 |
 
 Register sensitivity (Table 7): the same results with Open Charge Map added to
 OpenStreetMap. The Open Charge Map snapshot is not redistributed (see
 `data/raw/README.md`); fetch a current one with a free API key, or use the results already
-in `data/processed/paper3/source_sensitivity.csv`:
+in `data/processed/coverage/source_sensitivity.csv`:
 
 ```bash
 OCM_API_KEY=<key> python scripts/fetch_ocm_snapshot.py
-python scripts/paper3_source_sensitivity.py
+python scripts/source_sensitivity.py
 ```
 
 ## Data sources and licences

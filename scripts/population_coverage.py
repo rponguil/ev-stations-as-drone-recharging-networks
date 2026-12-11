@@ -19,12 +19,12 @@ Method
     the denominator of all coverage figures of the paper), the administrative polygon,
     and the covered area, i.e. the union of discs of radius R around the deduplicated
     sites, intersected with the analysis polygon (the same construction as the area
-    coverage, scripts/paper3_policy_analysis.py).
+    coverage, scripts/policy_analysis.py).
   * Cell code: CRS3035RES1000mN{y}E{x}, where (x, y) is the lower-left corner of the cell
     (INSPIRE / EEA reference grid convention).
 
-Writes data/processed/paper3/population_coverage.csv and population_gaps.csv.
-Run from the repository root:  python3 scripts/paper3_population_coverage.py
+Writes data/processed/coverage/population_coverage.csv and population_gaps.csv.
+Run from the repository root:  python3 scripts/population_coverage.py
 """
 import os, sys, re, json
 import numpy as np, pandas as pd, geopandas as gpd
@@ -33,7 +33,7 @@ from shapely.ops import unary_union
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from paper3_policy_analysis import load_city, CITIES, OSM, OUT, PROJ  # noqa: E402
+from policy_analysis import load_city, CITIES, OSM, OUT, PROJ  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 POP = os.path.join(ROOT, "data", "raw", "population")

@@ -20,7 +20,7 @@ from scipy.spatial.distance import pdist
 BASE    = os.path.abspath("..")
 CS_DIR  = f"{BASE}/data/raw/charging_stations"
 OSM_DIR = f"{BASE}/data/raw/osm"
-FIG_DIR = f"{BASE}/data/processed/paper3"
+FIG_DIR = f"{BASE}/data/processed/coverage"
 os.makedirs(FIG_DIR, exist_ok=True)
 
 CITY_NAMES = ["ghent", "amsterdam", "barcelona", "berlin", "lisbon"]
@@ -859,4 +859,4 @@ print(f"\nAll {n_batt_limited} of {len(df_time)} scenarios are battery-limited, 
 
 
 
-print('PAPER3_NB_DONE', flush=True)
+print('COVERAGE_NB_DONE', flush=True)
