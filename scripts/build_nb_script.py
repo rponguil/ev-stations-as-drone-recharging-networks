@@ -1,6 +1,6 @@
 """Build a standalone script from 01_coverage_analysis.ipynb.
 
-Same rationale as the paper-4 build scripts: `nbconvert --execute` is all-or-nothing,
+`nbconvert --execute` is all-or-nothing,
 and on a timeout it leaves the notebook holding its previous outputs, which look
 valid. The cells are extracted from the notebook JSON rather than re-typed, so the
 script cannot drift from the notebook it claims to run.

@@ -370,6 +370,7 @@ for ax, city, color in zip(axes, CITY_NAMES, COLORS):
             va="top", fontsize=8, fontweight="bold",
             bbox=dict(boxstyle="round,pad=0.3", fc="white", alpha=0.8))
     ax.tick_params(labelsize=6)
+    ax.set_xlabel(""); ax.set_ylabel("")
     ax.set_aspect("equal")
 
 handles = [Patch(color="#A5D6A7", label="Covered (within 2 km of an EV station)"),
