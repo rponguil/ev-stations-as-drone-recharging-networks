@@ -24,9 +24,9 @@ Run every command from the repository root.
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/download_data.py            # verify the inputs against CHECKSUMS.sha256
-python scripts/run_coverage_nb.py            # the notebook as a script: Tables 1, 4, 5, Figures 1-6,
+python scripts/run_coverage_nb.py            # the notebook as a script: Tables 1, 4, 5, Figures 1-4, 6, 7,
                                            # set cover (setcover_results.json, setcover_curve.csv)
-python scripts/policy_analysis.py   # radial profile, pad cost, connectivity (Figures 7-8)
+python scripts/policy_analysis.py   # radial profile, pad cost, connectivity (Figures 5 and 8)
 python scripts/population_coverage.py  # coverage weighted by resident population (Table 3)
 python scripts/independent_check.py # re-derives Table 1 by a separate code path
 ```
@@ -34,14 +34,16 @@ python scripts/independent_check.py # re-derives Table 1 by a separate code path
 `scripts/run_coverage_nb.py` is generated from `notebooks/01_coverage_analysis.ipynb`
 by `scripts/build_nb_script.py`, so the two cannot drift; the notebook can also be run
 in Jupyter. Figures are written to `data/processed/coverage/`; the copies used in the paper are
-in `results/`. `policy_analysis.py` reads the set-cover outputs, so it runs after the
+in `results/`. The figure files keep the numbering of an earlier figure order: in the paper,
+`fig7_radial_gaps.pdf` is Figure 5, `fig5_power_distribution.pdf` is Figure 6 and
+`fig6_city_comparison.pdf` is Figure 7; the other five match. `policy_analysis.py` reads the set-cover outputs, so it runs after the
 notebook; `population_coverage.py` reuses its station and polygon loading.
 
 | Output (`data/processed/coverage/`) | Produced by | Used in the paper |
 |---|---|---|
 | `table1_summary.csv`, `table2_charging_times.csv`, `gap_analysis.csv` | notebook | Tables 1, 4 and 5 |
 | `setcover_results.json`, `setcover_curve.csv` | notebook | Table 6, Figure 8 |
-| `radial_coverage.csv`, `cost_benefit.csv`, `connectivity.csv` | `policy_analysis.py` | Section 4.4, Tables 2 and 6, Figure 7 |
+| `radial_coverage.csv`, `cost_benefit.csv`, `connectivity.csv` | `policy_analysis.py` | Section 4.4, Tables 2 and 6, Figure 5 |
 | `population_coverage.csv`, `population_gaps.csv` | `population_coverage.py` | Section 4.5, Table 3 |
 | `source_sensitivity.csv` | `source_sensitivity.py` | Table 7 |
 

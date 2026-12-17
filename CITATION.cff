@@ -5,7 +5,7 @@ authors:
   - given-names: Ronald
     family-names: Ponguillo-Intriago
     orcid: "https://orcid.org/0000-0002-7554-8367"
-version: "1.0.0"
+version: "1.0.1"
 license: MIT
 repository-code: "https://github.com/rponguil/ev-stations-as-drone-recharging-networks"
 abstract: >-
